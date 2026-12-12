@@ -2,9 +2,12 @@ name: Daily scan
 
 on:
   schedule:
-    # 19:50 UTC = 04:50 JST. GitHub often starts scheduled runs 5–20 minutes
-    # late, so listings are normally live a little after 5:00 JST.
+    # 19:50 UTC = 04:50 JST. GitHub can start scheduled runs hours late, or skip
+    # one, so there are two backup times (06:50 and 08:50 JST). A backup run
+    # stops straight away if today's listings are already live on the site.
     - cron: "50 19 * * *"
+    - cron: "50 21 * * *"
+    - cron: "50 23 * * *"
   workflow_dispatch: {}
   push:
     branches: [main]
@@ -25,24 +28,44 @@ jobs:
     timeout-minutes: 45
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy_retry.outputs.page_url }}
+    # On a scheduled run, every step below the check is skipped when today's
+    # listings are already live.
     steps:
+      - name: Are today's listings already live?
+        id: check
+        run: |
+          today=$(TZ=Asia/Tokyo date +%F)
+          live=$(curl -fsS --max-time 20 "https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/data/showtimes.json" \
+                 | python3 -c 'import json,sys; print(json.load(sys.stdin).get("today",""))' 2>/dev/null || true)
+          echo "Live listings are for: ${live:-unknown}; today is $today"
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$live" = "$today" ]; then
+            echo "Already up to date: nothing to do."
+            echo "run=no" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=yes" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/checkout@v4
+        if: steps.check.outputs.run == 'yes'
 
       - uses: actions/setup-python@v5
+        if: steps.check.outputs.run == 'yes'
         with:
           python-version: "3.12"
           cache: pip
 
       - name: Install
+        if: steps.check.outputs.run == 'yes'
         run: pip install -r requirements.txt
 
       - name: Test parser
+        if: steps.check.outputs.run == 'yes'
         run: python -m unittest discover tests
 
       - name: Scan theaters
         # A push that only changes the site redeploys without re-scanning.
-        if: github.event_name != 'push'
+        if: steps.check.outputs.run == 'yes' && github.event_name != 'push'
         env:
           # Optional: add this secret to get English titles for Japanese-only films.
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -52,17 +75,8 @@ jobs:
           OMDB_API_KEY: ${{ secrets.OMDB_API_KEY }}
         run: python -m scraper.run
 
-      - name: Keep pages that could not be parsed (for debugging)
-        if: always() && github.event_name != 'push'
-        uses: actions/upload-artifact@v4
-        with:
-          name: debug-html
-          path: debug/
-          if-no-files-found: ignore
-          retention-days: 7
-
       - name: Commit updated listings
-        if: github.event_name != 'push'
+        if: steps.check.outputs.run == 'yes' && github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -71,15 +85,44 @@ jobs:
             echo "No changes"
           else
             git commit -m "Listings for $(TZ=Asia/Tokyo date +%F)"
+            git pull --rebase --quiet origin main
             git push
           fi
 
       - name: Stamp app version (so installed apps pick up the new release)
+        if: steps.check.outputs.run == 'yes'
         run: sed -i "s/__BUILD__/${GITHUB_SHA::10}/" site/sw.js
 
       - uses: actions/configure-pages@v5
+        if: steps.check.outputs.run == 'yes'
+
       - uses: actions/upload-pages-artifact@v3
+        if: steps.check.outputs.run == 'yes'
         with:
           path: site
+
+      # GitHub sometimes hasn't registered the uploaded site a moment later
+      # ("No artifacts named github-pages were found"), so publishing is tried
+      # a second time after a short wait.
       - id: deploy
+        if: steps.check.outputs.run == 'yes'
+        continue-on-error: true
         uses: actions/deploy-pages@v4
+
+      - name: Wait before trying to publish again
+        if: steps.check.outputs.run == 'yes' && steps.deploy.outcome == 'failure'
+        run: sleep 90
+
+      - id: deploy_retry
+        if: steps.check.outputs.run == 'yes' && steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+
+      # Uploaded after publishing so it can't get in the way of it.
+      - name: Keep pages that could not be parsed (for debugging)
+        if: always() && steps.check.outputs.run == 'yes' && github.event_name != 'push'
+        uses: actions/upload-artifact@v4
+        with:
+          name: debug-html
+          path: debug/
+          if-no-files-found: ignore
+          retention-days: 7
