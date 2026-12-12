@@ -98,6 +98,7 @@ theaters:
     area_ja: 銀座
     type: arthouse
     eiga: https://eiga.com/theater/13/130101/3005/
+    enabled: false   # closed for good on 2026-10-25 (building being rebuilt)
   - name_en: Yebisu Garden Cinema
     name_ja: YEBISU GARDEN CINEMA
     area_en: Ebisu
