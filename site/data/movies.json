@@ -5,7 +5,7 @@
 "genres_eiga": [
 "music"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/100158/photo/58d3a532f225d69f.jpg",
 "poster_small": "https://media.eiga.com/images/movie/100158/photo/58d3a532f225d69f/320.jpg",
 "rating": "G",
@@ -50,7 +50,7 @@
 "genres_eiga": [
 "documentary"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/100381/photo/b5ba4c0e1da6e4cc.jpg",
 "poster_small": "https://media.eiga.com/images/movie/100381/photo/b5ba4c0e1da6e4cc/320.jpg",
 "rating": "G",
@@ -114,7 +114,7 @@
 "director": "リム・カーワイ",
 "fetched": "2026-12-30",
 "genres_eiga": [],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/100535/photo/277dd522087a193d.jpg",
 "poster_small": "https://media.eiga.com/images/movie/100535/photo/277dd522087a193d/320.jpg",
 "runtime": 88,
@@ -127,26 +127,6 @@
 "synopsis": "大阪を拠点に国境と言葉を越えて映画を撮り続けるマレーシア出身のリム・カーワイ監督が、「どこでもない、ここしかない」「いつか、どこかで」に続いて制作したバルカン半島3部作の完結編。 旅行でバルカン半島を訪れたマカオ出身のエヴァは、そこで映画監督のジェイと出会う。その後、パンデミックと戦争が世界を襲い、ジェイはエヴァにメッセージを残して姿を消してしまう。彼を捜すためバルカン半島を再訪したエヴァは、かつて自分が出演したジェイの映画が「いつか、どこかに」というタイトルで完成していたことを知る。ジェイの行方を追ってセルビア、マケドニア、ボスニアを巡る中で、エヴァは彼の過去と秘密を知る。 「いつか、どこかで」でも主演を務めたアデラ・ソーが主人公エヴァ、「COME & GO カム・アンド・ゴー」「あなたの微笑み」でもカーワイ監督と組んだ尚玄が映画監督ジェイを演じた。",
 "title_ja": "すべて、至るところにある",
 "year": 2023
-},
-"100557": {
-"country": "日本",
-"director": "前田哲",
-"fetched": "2026-10-31",
-"genres_eiga": [],
-"last_seen": "2026-11-02",
-"poster": "https://media.eiga.com/images/movie/100557/photo/9e1c95562944f7cd.jpg",
-"poster_small": "https://media.eiga.com/images/movie/100557/photo/9e1c95562944f7cd/320.jpg",
-"rating": "G",
-"runtime": 99,
-"scores": {
-"eiga": {
-"n": 196,
-"v": 3.8
-}
-},
-"synopsis": "作家・佐藤愛子が日々の暮らしと世の中への怒りや戸惑いを独特のユーモアでつづったベストセラーエッセイ集を、草笛光子主演で映画化。 これまで数々の文学賞を受賞してきた作家の佐藤愛子は、90歳を過ぎた現在は断筆宣言して人づきあいも減り、鬱々とした日々を過ごしていた。そんな彼女のもとに、中年の冴えない編集者・吉川がエッセイの執筆依頼を持ち込んでくる。生きづらい世の中への怒りを歯に衣着せぬ物言いでつづったエッセイは思いがけず大反響を呼び、愛子の人生は90歳にして大きく変わり始める。 編集者・吉川を唐沢寿明、愛子の娘・響子を真矢ミキ、孫・桃子を藤間爽子、吉川の妻・麻里子を木村多江、娘・美優を中島瑠菜が演じる。「老後の資金がありません！」などの前田哲監督がメガホンをとり、「水は海に向かって流れる」でも前田監督と組んだ大島里美が脚本を担当。",
-"title_ja": "九十歳。何がめでたい",
-"year": 2024
 },
 "100695": {
 "country": "ベルギー",
@@ -199,7 +179,7 @@
 "director": "エドワード・ヤン",
 "fetched": "2027-01-01",
 "genres_eiga": [],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/10071/photo/83effb1ac26fd5ae.jpg",
 "poster_small": "https://media.eiga.com/images/movie/10071/photo/83effb1ac26fd5ae/320.jpg",
 "rating": "PG12",
@@ -335,7 +315,7 @@
 "genres_eiga": [
 "scifi"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/101055/photo/13f49196ec023ded.jpg",
 "poster_small": "https://media.eiga.com/images/movie/101055/photo/13f49196ec023ded/320.jpg",
 "rating": "G",
@@ -354,18 +334,18 @@
 "101149": {
 "country": "日本",
 "director": "水島精二",
-"fetched": "2026-12-26",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "anime"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/101149/photo/75fb13700d8086d7.jpg",
 "poster_small": "https://media.eiga.com/images/movie/101149/photo/75fb13700d8086d7/320.jpg",
 "rating": "G",
 "runtime": 128,
 "scores": {
 "eiga": {
-"n": 148,
+"n": 154,
 "v": 3.6
 }
 },
@@ -573,11 +553,11 @@
 "101762": {
 "country": "台湾",
 "director": "ワン・トン",
-"fetched": "2026-12-24",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2026-12-27",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/101762/photo/cdd521edac513183.jpg",
 "poster_small": "https://media.eiga.com/images/movie/101762/photo/cdd521edac513183/320.jpg",
 "runtime": 98,
@@ -600,7 +580,7 @@
 "drama",
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/101763/photo/367d085c40425407.jpg",
 "poster_small": "https://media.eiga.com/images/movie/101763/photo/367d085c40425407/320.jpg",
 "runtime": 175,
@@ -665,7 +645,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/101970/photo/914b38f189473d5a.jpg",
 "poster_small": "https://media.eiga.com/images/movie/101970/photo/914b38f189473d5a/320.jpg",
 "rating": "G",
@@ -688,7 +668,7 @@
 "genres_eiga": [
 "history"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/102093/photo/d1b3ebd544042e07.jpg",
 "poster_small": "https://media.eiga.com/images/movie/102093/photo/d1b3ebd544042e07/320.jpg",
 "rating": "G",
@@ -772,16 +752,16 @@
 "102390": {
 "country": "日本",
 "director": "奥山由之",
-"fetched": "2026-12-26",
+"fetched": "2027-01-02",
 "genres_eiga": [],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/102390/photo/f2aea07350ad58f6.jpg",
 "poster_small": "https://media.eiga.com/images/movie/102390/photo/f2aea07350ad58f6/320.jpg",
 "rating": "G",
 "runtime": 86,
 "scores": {
 "eiga": {
-"n": 127,
+"n": 128,
 "v": 3.9
 }
 },
@@ -863,7 +843,7 @@
 "genres_eiga": [
 "action"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/102484/photo/9597a51726c7008b.jpg",
 "poster_small": "https://media.eiga.com/images/movie/102484/photo/9597a51726c7008b/320.jpg",
 "rating": "PG12",
@@ -886,7 +866,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/102527/photo/e62e498bbc449869.jpg",
 "poster_small": "https://media.eiga.com/images/movie/102527/photo/e62e498bbc449869/320.jpg",
 "rating": "G",
@@ -905,11 +885,11 @@
 "102562": {
 "country": "スイス",
 "director": "ラモン・チュルヒャー",
-"fetched": "2026-12-26",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "action"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/102562/photo/9057c70cfc34bf13.jpg",
 "poster_small": "https://media.eiga.com/images/movie/102562/photo/9057c70cfc34bf13/320.jpg",
 "rating": "PG12",
@@ -1013,7 +993,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/102826/photo/2507bf5ccb7f773e.jpg",
 "poster_small": "https://media.eiga.com/images/movie/102826/photo/2507bf5ccb7f773e/320.jpg",
 "rating": "G",
@@ -1167,19 +1147,19 @@
 "103055": {
 "country": "アメリカ",
 "director": "カイル・ムーニー",
-"fetched": "2026-12-26",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "horror"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/103055/photo/6f540feafb378110.jpg",
 "poster_small": "https://media.eiga.com/images/movie/103055/photo/6f540feafb378110/320.jpg",
 "rating": "R18+",
 "runtime": 91,
 "scores": {
 "eiga": {
-"n": 5,
-"v": 1.9
+"n": 33,
+"v": 2.5
 }
 },
 "synopsis": "世界規模のシステム障害が起こると懸念された「2000年問題」をモチーフにした青春パニックホラー。2000年を迎えた瞬間に電子機器が人類に一斉に襲いかかる恐怖を、1990年代のヒットソングの数々とともに描き出す。 1999年の大みそか。冴えない高校生イーライと親友ダニーは、憧れの同級生ローラも参加するニューイヤー・パーティーに潜り込む。酒と音楽に浮かれながら新しい時代の幕開けを祝う若者たちだったが、2000年を迎えた瞬間、電子機器が一斉に意思を持ちはじめ、人類への攻撃を開始。家電やコンピュータやおもちゃが人々の命を奪っていくなか、イーライたちは人類滅亡の危機に立ち向かうことになる。 主人公イーライを「IT イット “それ”が見えたら、終わり。」のジェイデン・マーテル、同級生ローラを「ウエスト・サイド・ストーリー」のレイチェル・ゼグラー、親友ダニーを「デッドプール2」のジュリアン・デニソンが演",
@@ -1195,7 +1175,7 @@
 "drama",
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/103070/photo/acbb0af480970771.jpg",
 "poster_small": "https://media.eiga.com/images/movie/103070/photo/acbb0af480970771/320.jpg",
 "rating": "G",
@@ -1217,7 +1197,7 @@
 "genres_eiga": [
 "documentary"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/103073/photo/77d289057df7f9b5.jpg",
 "poster_small": "https://media.eiga.com/images/movie/103073/photo/77d289057df7f9b5/320.jpg",
 "rating": "G",
@@ -1370,7 +1350,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/103471/photo/a0191fa3bcdb233a.jpg",
 "poster_small": "https://media.eiga.com/images/movie/103471/photo/a0191fa3bcdb233a/320.jpg",
 "rating": "G",
@@ -1389,19 +1369,19 @@
 "103488": {
 "country": "日本",
 "director": "瀬々敬久",
-"fetched": "2026-12-26",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/103488/photo/34ae5af0038d13e1.jpg",
 "poster_small": "https://media.eiga.com/images/movie/103488/photo/34ae5af0038d13e1/320.jpg",
 "rating": "G",
 "runtime": 155,
 "scores": {
 "eiga": {
-"n": 46,
-"v": 4.1
+"n": 324,
+"v": 4.2
 }
 },
 "synopsis": "1963年の全米ビルボードチャートで3週連続1位を記録した名曲「上を向いて歩こう」の誕生秘話と、その生みの親である作曲家・中村八大、作詞家・永六輔、歌手・坂本九の“六八九トリオ”の友情を、事実に基づいたフィクションとして映画化。 少年時代に戦争の悲惨さを経験した中村八大は、戦後は音楽に没頭し、天才ジャズピアニストとして名を馳せる。同じ時代に生まれた永六輔もまた、絶望を希望に変えるべく放送作家になる。ある日「1日で10曲」という無茶な作曲依頼を受けた八大は、街で偶然出くわした作詞未経験の六輔を強引に巻き込む。2人がわずか一夜で完成させた「黒い花びら」は、第1回日本レコード大賞を受賞する。あくなき探求心から単身ニューヨークへ渡った八大は、類まれな音楽性と演奏で、国籍を超えてその才能を認めさせていく。帰国後、八大は再び六輔と組んで新曲を制作するなかで、街頭テレビから聴こえてきた坂本九の歌声と出会",
@@ -1415,7 +1395,7 @@
 "genres_eiga": [
 "anime"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/103602/photo/7117a5664e310dda.jpg",
 "poster_small": "https://media.eiga.com/images/movie/103602/photo/7117a5664e310dda/320.jpg",
 "rating": "G",
@@ -1545,20 +1525,20 @@
 "103733": {
 "country": "ブラジル・フランス・オランダ・ドイツ合作",
 "director": "クレーベル・メンドンサ・フィーリョ",
-"fetched": "2026-12-26",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "thriller",
 "crime"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/103733/photo/1b7ba777b8ec3f6c.jpg",
 "poster_small": "https://media.eiga.com/images/movie/103733/photo/1b7ba777b8ec3f6c/320.jpg",
 "rating": "PG12",
 "runtime": 160,
 "scores": {
 "eiga": {
-"n": 34,
-"v": 3.2
+"n": 60,
+"v": 3.4
 }
 },
 "synopsis": "「アクエリアス」「バクラウ 地図から消された村」で高い評価を受けるブラジルのクレベール・メンドンサ・フィリオ監督が、自身の故郷でもあるブラジルの都市レシフェを舞台に、1970年代の軍事政権下、息子との再会を願って故郷に舞い戻った男の姿を描いたクライムスリラー。 1977年、軍事政権下のブラジル。逃亡中の身であるテクノロジー専門家のマルセロは、カーニバルの喧騒に紛れてレシフェの街に舞い戻る。抑圧されたわずかな自由にすがる人々と猜疑心が渦巻くこの国で、ある目的を果たそうとするマルセロだったが、レシフェの街もまた、彼が思い描いていた安全な避難場所とはほど遠いところであることに気づく。 主演は「シビル・ウォー アメリカ最後の日」やNetflixシリーズ「ナルコス」で知られるワグネル・モウラ。2025年・第78回カンヌ国際映画祭コンペティション部門で、監督賞および男優賞を受賞。さらに独立賞である国際",
@@ -1620,7 +1600,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/103812/photo/5bd6eaafde01c135.jpg",
 "poster_small": "https://media.eiga.com/images/movie/103812/photo/5bd6eaafde01c135/320.jpg",
 "runtime": 168,
@@ -1634,28 +1614,6 @@
 "title_en": "紅柿子 Red Persimmon",
 "title_ja": "赤い柿",
 "year": 1995
-},
-"103854": {
-"country": "日本",
-"director": "篠原哲雄",
-"fetched": "2026-10-31",
-"genres_eiga": [
-"drama"
-],
-"last_seen": "2026-11-02",
-"poster": "https://media.eiga.com/images/movie/103854/photo/30fbba45bba4f3c6.jpg",
-"poster_small": "https://media.eiga.com/images/movie/103854/photo/30fbba45bba4f3c6/320.jpg",
-"rating": "G",
-"runtime": 107,
-"scores": {
-"eiga": {
-"n": 11,
-"v": 3.3
-}
-},
-"synopsis": "農業や漁業といった日本の第1次産業を応援する映画「種まく旅人」シリーズの第5作。兵庫県淡路島でつくられる日本酒と、兵庫県を代表的な産地とする酒米・山田錦を題材に、関わる人々のものづくりの精神と現場での課題を描く。 日本酒を愛する農林水産省官僚の神崎理恵は、日本酒産業の現状を知るため、淡路島の老舗酒蔵・千年一酒造へ視察に訪れる。そこでは、伝統的な手法を貫こうとする蔵元・松元恒雄と、新しい方法を取り入れようとする息子・孝之がぶつかりあっていた。蔵人の中には藤原夏美ら若手の姿もあるが、杜氏の草野は後継者を育てることに焦りを募らせ、他の蔵人たちとの間に誤解が生じていた。理恵はさまざまな課題を目の当たりにし、日本酒を守るための解決策を模索する。その矢先、千年一酒造に海外からの事業買収の話が舞い込む。 菊川怜が主人公・理恵役で15年ぶりに映画に出演し、千年一酒造の息子・孝之を金子隼也、酒づくりに高い志",
-"title_ja": "種まく旅人 醪のささやき",
-"year": 2025
 },
 "103878": {
 "country": "日本",
@@ -1687,7 +1645,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/103908/photo/687f3afacff2f49c.jpg",
 "poster_small": "https://media.eiga.com/images/movie/103908/photo/687f3afacff2f49c/320.jpg",
 "rating": "G",
@@ -1800,7 +1758,7 @@
 "genres_eiga": [
 "mystery"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/104121/photo/bc44da3a94ac62ed.jpg",
 "poster_small": "https://media.eiga.com/images/movie/104121/photo/bc44da3a94ac62ed/320.jpg",
 "rating": "G",
@@ -1824,7 +1782,7 @@
 "anime",
 "action"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/104212/photo/467b354fa351c398.jpg",
 "poster_small": "https://media.eiga.com/images/movie/104212/photo/467b354fa351c398/320.jpg",
 "rating": "G",
@@ -1847,7 +1805,7 @@
 "genres_eiga": [
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/104217/photo/1851208b7444526e.jpg",
 "poster_small": "https://media.eiga.com/images/movie/104217/photo/1851208b7444526e/320.jpg",
 "rating": "PG12",
@@ -1865,18 +1823,18 @@
 "104218": {
 "country": "日本",
 "director": "錦織敦史",
-"fetched": "2026-12-15",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "anime"
 ],
-"last_seen": "2026-12-17",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/104218/photo/ed69ea195883d1f8.jpg",
 "poster_small": "https://media.eiga.com/images/movie/104218/photo/ed69ea195883d1f8/320.jpg",
 "rating": "PG12",
 "runtime": 104,
 "scores": {
 "eiga": {
-"n": 146,
+"n": 149,
 "v": 3.5
 }
 },
@@ -1968,23 +1926,6 @@
 "title_ja": "公園",
 "year": 2024
 },
-"104254": {
-"country": "コンゴ・ベルギー・ドイツ・ブルキナファソ・カタール合作",
-"director": "ネルソン・マケンゴ",
-"fetched": "2026-10-31",
-"genres_eiga": [
-"documentary"
-],
-"last_seen": "2026-11-02",
-"poster": "https://media.eiga.com/images/movie/104254/photo/bb6f639dd70f2949.jpg",
-"poster_small": "https://media.eiga.com/images/movie/104254/photo/bb6f639dd70f2949/320.jpg",
-"runtime": 96,
-"scores": {},
-"synopsis": "山形国際ドキュメンタリー映画祭2025（25年10月9～16日）インターナショナル・コンペティション部門上映作品。",
-"title_en": "Rising Up at Night",
-"title_ja": "終わりなき夜",
-"year": 2024
-},
 "104257": {
 "country": "シリア・フランス・ドイツ合作",
 "director": "アンマール・アルベイク",
@@ -2066,7 +2007,7 @@
 "genres_eiga": [
 "action"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/104267/photo/dc451218e0054670.jpg",
 "poster_small": "https://media.eiga.com/images/movie/104267/photo/dc451218e0054670/320.jpg",
 "rating": "G",
@@ -2132,7 +2073,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/104299/photo/6064a7d4e501320b.jpg",
 "poster_small": "https://media.eiga.com/images/movie/104299/photo/6064a7d4e501320b/320.jpg",
 "rating": "PG12",
@@ -2313,7 +2254,7 @@
 "genres_eiga": [
 "mystery"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/104402/photo/31dfef6f1c38d4fd.jpg",
 "poster_small": "https://media.eiga.com/images/movie/104402/photo/31dfef6f1c38d4fd/320.jpg",
 "rating": "PG12",
@@ -2332,18 +2273,18 @@
 "104404": {
 "country": "アメリカ・イギリス・フランス・イタリア・アイルランド・ドイツ合作",
 "director": "ジム・ジャームッシュ",
-"fetched": "2026-12-26",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/104404/photo/615276a81882819c.jpg",
 "poster_small": "https://media.eiga.com/images/movie/104404/photo/615276a81882819c/320.jpg",
 "rating": "G",
 "runtime": 111,
 "scores": {
 "eiga": {
-"n": 202,
+"n": 213,
 "v": 3.6
 }
 },
@@ -2401,19 +2342,19 @@
 "104414": {
 "country": "イタリア",
 "director": "パオロ・ソレンティーノ",
-"fetched": "2026-12-26",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/104414/photo/51faaed57bd8cc97.jpg",
 "poster_small": "https://media.eiga.com/images/movie/104414/photo/51faaed57bd8cc97/320.jpg",
 "rating": "G",
 "runtime": 133,
 "scores": {
 "eiga": {
-"n": 7,
-"v": 4.0
+"n": 41,
+"v": 3.7
 }
 },
 "synopsis": "イタリアの名匠パオロ・ソレンティーノが監督・脚本を手がけ、「グレート・ビューティー 追憶のローマ」など多くの作品でタッグを組んできたトニ・セルビッロを主演に迎えて描くヒューマンドラマ。引退間際に重大な決断を迫られる大統領の葛藤を、イタリアの歴史的建造物の数々を用いた壮麗な映像美で描き出す。 イタリア大統領マリアーノ・デ・サンティスは、8年前に他界した最愛の妻の死をいまだに乗り越えられずにいた。大統領の任期満了まであと6カ月に迫るなか、敬虔なカトリック教徒にして法律家でもある彼の前に、安楽死合法化法案と、殺人罪で服役中の2人の受刑者への恩赦という、国の命運を左右する3つの署名が突きつけられる。悩めるマリアーノは、法律顧問を務める娘ドロテアや亡き妻の秘密を知る旧友らと対話を重ねるも答えは見つからず、孤独を深めていく。 イタリア大統領セルジオ・マッタレッラがアルツハイマー病の妻を殺害した高齢男性",
@@ -2653,7 +2594,7 @@
 "genres_eiga": [
 "action"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/104560/photo/ca0e8a1234e6860b.jpg",
 "poster_small": "https://media.eiga.com/images/movie/104560/photo/ca0e8a1234e6860b/320.jpg",
 "rating": "G",
@@ -2719,19 +2660,19 @@
 "104590": {
 "country": "日本",
 "director": "源孝志",
-"fetched": "2026-12-26",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "mystery",
 "history"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/104590/photo/79b4806da4bb2a70.jpg",
 "poster_small": "https://media.eiga.com/images/movie/104590/photo/79b4806da4bb2a70/320.jpg",
 "rating": "G",
 "runtime": 120,
 "scores": {
 "eiga": {
-"n": 1114,
+"n": 1115,
 "v": 4.1
 }
 },
@@ -2861,7 +2802,7 @@
 "anime",
 "fantasy"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/104715/photo/e4ccea857b37e685.jpg",
 "poster_small": "https://media.eiga.com/images/movie/104715/photo/e4ccea857b37e685/320.jpg",
 "rating": "G",
@@ -2976,7 +2917,7 @@
 "action",
 "crime"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/104772/photo/762d3ce83b54ef8a.jpg",
 "poster_small": "https://media.eiga.com/images/movie/104772/photo/762d3ce83b54ef8a/320.jpg",
 "rating": "PG12",
@@ -2995,19 +2936,19 @@
 "104773": {
 "country": "アメリカ・メキシコ合作",
 "director": "ビル・コンドン",
-"fetched": "2026-12-26",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "music"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/104773/photo/ac4e2c70f1c51834.jpg",
 "poster_small": "https://media.eiga.com/images/movie/104773/photo/ac4e2c70f1c51834/320.jpg",
 "rating": "G",
 "runtime": 128,
 "scores": {
 "eiga": {
-"n": 4,
-"v": 4.1
+"n": 18,
+"v": 4.0
 }
 },
 "synopsis": "「グレイテスト・ショーマン」「シカゴ」などのビル・コンドン監督がジェニファー・ロペスを主演に迎え、トニー賞7部門に輝いたブロードウェイミュージカル「蜘蛛女のキス」を映画化。1985年にウィリアム・ハート主演で映画化されたことでも知られるマヌエル・プイグの小説を原作とする傑作ミュージカルを、ミュージカル映画の名手コンドン監督が壮麗な映像でスクリーンによみがえらせる。 1983年、軍事独裁政権下のアルゼンチン。政治犯として投獄された革命家バレンティンは、映画好きの青年モリーナと同じ監房に収容されるが、境遇も価値観も正反対の2人は互いを理解できずにいた。そんなある日、モリーナは大好きな銀幕スター、イングリッド・ルナの映画「蜘蛛女のキス」について語りはじめる。モリーナの語りに導かれるように、冷たく無機質な監房は華やかな歌とダンスが繰り広げられる夢のような世界へと姿を変え、物語を通して2人の囚人は心",
@@ -3023,7 +2964,7 @@
 "drama",
 "history"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/104778/photo/9311524f995464ed.jpg",
 "poster_small": "https://media.eiga.com/images/movie/104778/photo/9311524f995464ed/320.jpg",
 "rating": "G",
@@ -3069,7 +3010,7 @@
 "romance",
 "documentary"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/104799/photo/df81e09c1dff84b6.jpg",
 "poster_small": "https://media.eiga.com/images/movie/104799/photo/df81e09c1dff84b6/320.jpg",
 "rating": "G",
@@ -3115,7 +3056,7 @@
 "genres_eiga": [
 "action"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/104817/photo/3576c4aad1b9f0ea.jpg",
 "poster_small": "https://media.eiga.com/images/movie/104817/photo/3576c4aad1b9f0ea/320.jpg",
 "rating": "G",
@@ -3161,7 +3102,7 @@
 "genres_eiga": [
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/104828/photo/6aa92f088b3766f7.jpg",
 "poster_small": "https://media.eiga.com/images/movie/104828/photo/6aa92f088b3766f7/320.jpg",
 "rating": "G",
@@ -3184,7 +3125,7 @@
 "documentary",
 "music"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/104848/photo/008fea0f1bd0b664.jpg",
 "poster_small": "https://media.eiga.com/images/movie/104848/photo/008fea0f1bd0b664/320.jpg",
 "rating": "G",
@@ -3228,7 +3169,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/104889/photo/ed21136e22f5f563.jpg",
 "poster_small": "https://media.eiga.com/images/movie/104889/photo/ed21136e22f5f563/320.jpg",
 "rating": "G",
@@ -3251,7 +3192,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/104895/photo/cab1fa4dd7041fa6.jpg",
 "poster_small": "https://media.eiga.com/images/movie/104895/photo/cab1fa4dd7041fa6/320.jpg",
 "rating": "G",
@@ -3274,7 +3215,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/104898/photo/020128b18191d69b.jpg",
 "poster_small": "https://media.eiga.com/images/movie/104898/photo/020128b18191d69b/320.jpg",
 "rating": "G",
@@ -3320,7 +3261,7 @@
 "anime",
 "history"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/104923/photo/c321f0748a0f4092.jpg",
 "poster_small": "https://media.eiga.com/images/movie/104923/photo/c321f0748a0f4092/320.jpg",
 "rating": "G",
@@ -3388,7 +3329,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/104992/photo/6e63d2147745fd2e.jpg",
 "poster_small": "https://media.eiga.com/images/movie/104992/photo/6e63d2147745fd2e/320.jpg",
 "rating": "G",
@@ -3403,29 +3344,6 @@
 "title_ja": "mentor",
 "year": 2026
 },
-"104994": {
-"country": "日本",
-"director": "萱野孝幸",
-"fetched": "2026-10-31",
-"genres_eiga": [
-"drama",
-"mystery"
-],
-"last_seen": "2026-11-02",
-"poster": "https://media.eiga.com/images/movie/104994/photo/87cd6fd075c2a8b2.jpg",
-"poster_small": "https://media.eiga.com/images/movie/104994/photo/87cd6fd075c2a8b2/320.jpg",
-"rating": "G",
-"runtime": 114,
-"scores": {
-"eiga": {
-"n": 19,
-"v": 3.6
-}
-},
-"synopsis": "これまで多くの映画やドラマでさまざまな役どころを演じてきた俳優の津田寛治が、主役として初めて自分自身を演じた新感覚ミステリー。 映画ファンであれば誰もが知る俳優・津田寛治。撮影や稽古、打ち合わせ、イベントなど多忙な日々を送る彼に「撮休」という概念はない。ある日を境に、津田の周囲で不可解な出来事が起こるようになり、彼は自分が何者かに付きまとわれているという疑いを持ちはじめる。津田は次第に精神をすり減らし、自分自身を見失い、ついには奇妙な幻覚まで見るようになってしまう。そんな彼に、驚きの事実が待ち受けていた。 渡辺哲、岩崎ひろみ、篠田諒、駒井蓮、板橋駿谷、映画監督の井口昇が本人役で登場するほか、津田の娘・幸役で平澤由理、映画監督・傘無定久役でこばやし元樹、若手人気タレント・忍木田RENTO役で一ノ瀬竜、津田のマネージャー・久味星子役で中村祐美子が出演。「断捨離パラダイス」「夜を越える旅」の萱野",
-"title_ja": "津田寛治に撮休はない",
-"year": 2025
-},
 "105011": {
 "country": "日本",
 "director": "山下清悟",
@@ -3433,7 +3351,7 @@
 "genres_eiga": [
 "anime"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/105011/photo/a50bac68030c0d85.jpg",
 "poster_small": "https://media.eiga.com/images/movie/105011/photo/a50bac68030c0d85/320.jpg",
 "rating": "G",
@@ -3547,7 +3465,7 @@
 "genres_eiga": [
 "anime"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/105075/photo/1d3bc3c7c5e4ce26.jpg",
 "poster_small": "https://media.eiga.com/images/movie/105075/photo/1d3bc3c7c5e4ce26/320.jpg",
 "rating": "PG12",
@@ -3635,7 +3553,7 @@
 "anime",
 "action"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/105109/photo/48db1bb8de88d0b8.jpg",
 "poster_small": "https://media.eiga.com/images/movie/105109/photo/48db1bb8de88d0b8/320.jpg",
 "rating": "G",
@@ -3670,28 +3588,6 @@
 },
 "synopsis": "東京都立日比谷高校に実在する部活動「雑草研究部」をモチーフに、脚本家・映画監督の上村奈帆とシナリオ制作チーム「モノガタリラボ」が原作を開発して誕生した漫画「ザッケン！」（小学館刊）を、上村が自ら脚本・監督を務めて映画化した青春ストーリー。自分がわからずに迷う思春期の少女が、それまで見向きもしていなかった足元に生える雑草から、自分らしさを見つけていく姿を繊細かつみずみずしく描く。 高校1年生の春。何かに夢中になれるわけでもなく、ただ日々をこなすだけの、どこにでもいる少女だった杉野ゆかりは、雑草を愛し、その生命力に魅せられている同級生の徳田みみ＝通称「ドクダミちゃん」と出会う。少し風変りだが、まっすぐでピュアな心を持つ彼女に、ゆかりも少しずつ心を開いていく。ドクダミちゃんは「ザッケン」こと「雑草研究部」の復活を願っており、ゆかりはその熱意に戸惑いながらも、彼女とともにザッケン復活を目指す活動を",
 "title_ja": "ザッケン！",
-"year": 2026
-},
-"105185": {
-"country": "日本",
-"director": "是枝裕和",
-"fetched": "2026-10-27",
-"genres_eiga": [
-"anime"
-],
-"last_seen": "2026-11-02",
-"poster": "https://media.eiga.com/images/movie/105185/photo/2207a11effeeec0d.jpg",
-"poster_small": "https://media.eiga.com/images/movie/105185/photo/2207a11effeeec0d/320.jpg",
-"rating": "G",
-"runtime": 99,
-"scores": {
-"eiga": {
-"n": 563,
-"v": 3.8
-}
-},
-"synopsis": "「チェンソーマン」で知られる漫画家・藤本タツキが2021年に発表し、劇場アニメ版も大きな話題を集めた同名漫画を、「万引き家族」「怪物」の是枝裕和が監督・脚本・編集を手がけて実写映画化。漫画へのひたむきな思いで結ばれた2人の少女の13年間にわたる軌跡を、秋田県にかほ市を中心に撮影された美しい四季とともに丁寧に描き出す。 自信家である小学4年生の藤野は、学年新聞に4コマ漫画を連載し、クラスメイトたちから絶賛されていた。しかしある日、学年新聞に掲載された不登校の同級生・京本の漫画を見て、その圧倒的な画力に打ちのめされる。それ以来、藤野は絵がうまくなりたい一心で漫画を描き続けるが、京本との差は埋まらず、一度は漫画を描くことを諦めてしまう。しかし卒業式の日、京本の家に卒業証書を届けに行った藤野は、京本が自分の漫画のファンだったことを知る。漫画へのひたむきな思いで結ばれた藤野と京本は一緒に漫画を描くよ",
-"title_ja": "ルックバック",
 "year": 2026
 },
 "105204": {
@@ -3773,7 +3669,7 @@
 "comedy",
 "music"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/105232/photo/2f1c4eab956d794e.jpg",
 "poster_small": "https://media.eiga.com/images/movie/105232/photo/2f1c4eab956d794e/320.jpg",
 "rating": "G",
@@ -3817,7 +3713,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/105245/photo/5b4d0801714408a7.jpg",
 "poster_small": "https://media.eiga.com/images/movie/105245/photo/5b4d0801714408a7/320.jpg",
 "rating": "G",
@@ -3957,7 +3853,7 @@
 "anime",
 "action"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/105290/photo/c1a0bbae66e293c6.jpg",
 "poster_small": "https://media.eiga.com/images/movie/105290/photo/c1a0bbae66e293c6/320.jpg",
 "rating": "G",
@@ -4047,7 +3943,7 @@
 "genres_eiga": [
 "documentary"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/105347/photo/61f53f96edea4954.jpg",
 "poster_small": "https://media.eiga.com/images/movie/105347/photo/61f53f96edea4954/320.jpg",
 "rating": "G",
@@ -4107,7 +4003,7 @@
 "action",
 "scifi"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/105394/photo/270dcd5efc0080b9.jpg",
 "poster_small": "https://media.eiga.com/images/movie/105394/photo/270dcd5efc0080b9/320.jpg",
 "rating": "G",
@@ -4178,7 +4074,7 @@
 "mystery",
 "history"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/105427/photo/a4101f785d3488eb.jpg",
 "poster_small": "https://media.eiga.com/images/movie/105427/photo/a4101f785d3488eb/320.jpg",
 "rating": "G",
@@ -4260,28 +4156,6 @@
 },
 "synopsis": "ベストセラー作家・東野圭吾が、罪と罰というテーマを重厚な物語で描いた同名ミステリー小説を、実写映画「秒速5センチメートル」の松村北斗（SixTONES）とNHK連続テレビ小説「あんぱん」の今田美桜が主演を務めて映画化。解決したはずの殺人事件の容疑者の息子と被害者の娘が手を組み、事件の真相を追う姿を描き出す。 善良な弁護士・白石健介が刺殺された事件は、容疑者として浮上した倉木達郎が犯行を自供したことにより解決したはずだった。しかし、容疑者の息子である倉木和真と被害者の娘の白石美令は、互いの父親の言動に違和感を抱く。出会ってはならないはずの2人は手を取り合い、共に事件の真相を追いはじめる。 容疑者の息子・倉木和真を松村、被害者の娘・白石美令を今田が演じ、容疑者・倉木達郎役で三浦友和、被害者・白石健介役で中村芝翫、事件を捜査する警視庁捜査一課の刑事・五代努役で柄本佑、五代と共に行動する所轄の刑事",
 "title_ja": "白鳥とコウモリ",
-"year": 2026
-},
-"105477": {
-"country": "日本",
-"director": "清水崇",
-"fetched": "2026-10-27",
-"genres_eiga": [
-"mystery"
-],
-"last_seen": "2026-11-02",
-"poster": "https://media.eiga.com/images/movie/105477/photo/22ae70136e47747c.jpg",
-"poster_small": "https://media.eiga.com/images/movie/105477/photo/22ae70136e47747c/320.jpg",
-"rating": "G",
-"runtime": 117,
-"scores": {
-"eiga": {
-"n": 395,
-"v": 2.5
-}
-},
-"synopsis": "ミステリー界の巨匠・横溝正史の代表作のひとつで、過去にも数多く映画化、ドラマ化された「八つ墓村」を、「呪怨」シリーズの清水崇監督が新たに映画化。尾上松也が金田一耕助役を演じて主演を務める。 就職の内定も得られず、彼女もいない大学生の井川辰弥のもとに母の訃報が舞い込む。辰弥は探偵・金田一耕助に誘われ、岡山県の山奥に潜む、亡き母のルーツである「八つ墓村」を訪れる。名家・田治見家の莫大な遺産の相続人である辰弥の来訪に合わせたかのように、村では不可解な連続殺人事件が発生する。辰弥は亡き母のルーツをたどる中、金田一とともに連続事件に巻き込まれてゆく。 尾上松也が金田一を演じるほか、辰弥役を奥智哉、未亡人・森美也子役を堀田真由、双子の大叔母役を高島礼子、田治見家の先代とその長男役を滝藤賢一がそれぞれ演じる。",
-"title_ja": "八つ墓村",
 "year": 2026
 },
 "105481": {
@@ -4428,7 +4302,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/105547/photo/02a78cc42ff852d8.jpg",
 "poster_small": "https://media.eiga.com/images/movie/105547/photo/02a78cc42ff852d8/320.jpg",
 "rating": "G",
@@ -4672,7 +4546,7 @@
 "drama",
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/105726/photo/4349ed9777933ecb.jpg",
 "poster_small": "https://media.eiga.com/images/movie/105726/photo/4349ed9777933ecb/320.jpg",
 "rating": "G",
@@ -4742,7 +4616,7 @@
 "action",
 "suspense"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/105737/photo/37abb530051e4369.jpg",
 "poster_small": "https://media.eiga.com/images/movie/105737/photo/37abb530051e4369/320.jpg",
 "rating": "PG12",
@@ -4964,7 +4838,7 @@
 "action",
 "scifi"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/105854/photo/9d89b40a63ae90d5.jpg",
 "poster_small": "https://media.eiga.com/images/movie/105854/photo/9d89b40a63ae90d5/320.jpg",
 "rating": "G",
@@ -5007,7 +4881,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/105857/photo/839b37aace7ea9b7.jpg",
 "poster_small": "https://media.eiga.com/images/movie/105857/photo/839b37aace7ea9b7/320.jpg",
 "rating": "G",
@@ -5048,19 +4922,19 @@
 "105868": {
 "country": "アイルランド・アメリカ合作",
 "director": "ジョン・カーニー",
-"fetched": "2026-12-26",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "drama",
 "music"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/105868/photo/c7d334921b2f7b0d.jpg",
 "poster_small": "https://media.eiga.com/images/movie/105868/photo/c7d334921b2f7b0d/320.jpg",
 "rating": "G",
 "runtime": 98,
 "scores": {
 "eiga": {
-"n": 13,
+"n": 54,
 "v": 4.0
 }
 },
@@ -5159,7 +5033,7 @@
 "genres_eiga": [
 "mystery"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/105889/photo/6f5905e7678ce48b.jpg",
 "poster_small": "https://media.eiga.com/images/movie/105889/photo/6f5905e7678ce48b/320.jpg",
 "rating": "G",
@@ -5248,7 +5122,7 @@
 "drama",
 "music"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/105911/photo/4e6bf60e94be3492.jpg",
 "poster_small": "https://media.eiga.com/images/movie/105911/photo/4e6bf60e94be3492/320.jpg",
 "rating": "PG12",
@@ -5315,7 +5189,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/105938/photo/2766e4f9a71d87a5.jpg",
 "poster_small": "https://media.eiga.com/images/movie/105938/photo/2766e4f9a71d87a5/320.jpg",
 "rating": "G",
@@ -5337,7 +5211,7 @@
 "genres_eiga": [
 "thriller"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/105952/photo/0f9fbbe50434d6b0.jpg",
 "poster_small": "https://media.eiga.com/images/movie/105952/photo/0f9fbbe50434d6b0/320.jpg",
 "rating": "PG12",
@@ -5523,7 +5397,7 @@
 "genres_eiga": [
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106044/photo/72ab3e6bf17d3b38.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106044/photo/72ab3e6bf17d3b38/320.jpg",
 "rating": "G",
@@ -5590,7 +5464,7 @@
 "genres_eiga": [
 "action"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106060/photo/c83f49f76cd4f02f.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106060/photo/c83f49f76cd4f02f/320.jpg",
 "rating": "R15+",
@@ -5684,7 +5558,7 @@
 "genres_eiga": [
 "anime"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106095/photo/9b4e0e68e7c96c5e.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106095/photo/9b4e0e68e7c96c5e/320.jpg",
 "rating": "G",
@@ -5796,7 +5670,7 @@
 "documentary",
 "music"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106113/photo/af65823a5bd18679.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106113/photo/af65823a5bd18679/320.jpg",
 "rating": "PG12",
@@ -5902,7 +5776,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106146/photo/c4dd888bdc81c95e.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106146/photo/c4dd888bdc81c95e/320.jpg",
 "rating": "G",
@@ -5945,7 +5819,7 @@
 "director": "ピエール・クレトン",
 "fetched": "2027-01-01",
 "genres_eiga": [],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106150/photo/e6b293b3cfb62d9f.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106150/photo/e6b293b3cfb62d9f/320.jpg",
 "scores": {},
@@ -5959,7 +5833,7 @@
 "director": "アントン・バレクジョン",
 "fetched": "2027-01-01",
 "genres_eiga": [],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106151/photo/3483f86b52766d24.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106151/photo/3483f86b52766d24/320.jpg",
 "scores": {},
@@ -5975,7 +5849,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106153/photo/50d6cedc7902398b.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106153/photo/50d6cedc7902398b/320.jpg",
 "scores": {},
@@ -6037,7 +5911,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106187/photo/d0cc1a7ff1d5ac32.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106187/photo/d0cc1a7ff1d5ac32/320.jpg",
 "rating": "PG12",
@@ -6055,18 +5929,18 @@
 "106190": {
 "country": "日本",
 "director": "押井守",
-"fetched": "2026-12-26",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "anime"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106190/photo/bb783c99ca6bf89b.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106190/photo/bb783c99ca6bf89b/320.jpg",
 "rating": "G",
 "runtime": 100,
 "scores": {
 "eiga": {
-"n": 495,
+"n": 502,
 "v": 3.8
 }
 },
@@ -6264,7 +6138,7 @@
 "horror",
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106213/photo/14af5c5b055159f1.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106213/photo/14af5c5b055159f1/320.jpg",
 "rating": "R15+",
@@ -6373,18 +6247,18 @@
 "106250": {
 "country": "日本",
 "director": "渡邉直子",
-"fetched": "2026-12-26",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106250/photo/84baefbf9411f598.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106250/photo/84baefbf9411f598/320.jpg",
 "rating": "R15+",
 "runtime": 101,
 "scores": {
 "eiga": {
-"n": 69,
+"n": 72,
 "v": 3.5
 }
 },
@@ -6421,7 +6295,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106264/photo/a3d79719133baa78.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106264/photo/a3d79719133baa78/320.jpg",
 "rating": "G",
@@ -6466,7 +6340,7 @@
 "genres_eiga": [
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106273/photo/2e58eb7c7b5cced6.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106273/photo/2e58eb7c7b5cced6/320.jpg",
 "rating": "G",
@@ -6645,7 +6519,7 @@
 "drama",
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106300/photo/b92d2498cc0e77b1.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106300/photo/b92d2498cc0e77b1/320.jpg",
 "rating": "G",
@@ -6843,29 +6717,6 @@
 "title_ja": "本当にあった話（の話）",
 "year": 2026
 },
-"106332": {
-"country": "アメリカ",
-"director": "デビッド・エアー",
-"fetched": "2026-10-27",
-"genres_eiga": [
-"drama"
-],
-"last_seen": "2026-11-02",
-"poster": "https://media.eiga.com/images/movie/106332/photo/7cca6653fde1f9cc.jpg",
-"poster_small": "https://media.eiga.com/images/movie/106332/photo/7cca6653fde1f9cc/320.jpg",
-"rating": "G",
-"runtime": 101,
-"scores": {
-"eiga": {
-"n": 591,
-"v": 3.8
-}
-},
-"synopsis": "ブラッド・ピットが主演を務め、アラスカ奥地に取り残された退役軍人と義足の元偵察犬の言葉を超えた絆を描いたサバイバルドラマ。 かつて陸軍特殊部隊で生死を共にした退役軍人ジェームズと元軍用偵察犬で義足のオーディンは、現在も相棒として深いつながりで結ばれていた。アラスカ上空を飛行中にアクシデントに見舞われた彼らは、「魔の領域（ハート・オブ・ビースト）」と呼ばれる奥地に不時着してしまう。マイホームへの生還を目指し、互いを支え合いながら過酷な大自然を乗り越えていく彼らだったが……。 「フューリー」でもブラッド・ピットと組んだデビッド・エアー監督がメガホンをとり、製作にはピットのほか「ラ・ラ・ランド」のデイミアン・チャゼル監督や「メイズ・ランナー」シリーズなどのプロデューサーであるマーティ・ボーウェンが名を連ねる。共演は「セッション」のJ・K・シモンズ、ドラマ「ここが世界の最北端」のアンナ・ラム。",
-"title_en": "Heart of the Beast",
-"title_ja": "ハート・オブ・ビースト",
-"year": 2026
-},
 "106333": {
 "country": "日本",
 "director": "小西晴子",
@@ -6874,7 +6725,7 @@
 "action",
 "documentary"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106333/photo/f609b6e4c77aace0.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106333/photo/f609b6e4c77aace0/320.jpg",
 "rating": "G",
@@ -7025,7 +6876,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106367/photo/46384af095ec7679.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106367/photo/46384af095ec7679/320.jpg",
 "rating": "G",
@@ -7160,7 +7011,7 @@
 "director": "草場尚也",
 "fetched": "2026-12-29",
 "genres_eiga": [],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106383/photo/e2435208939cf186.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106383/photo/e2435208939cf186/320.jpg",
 "rating": "G",
@@ -7252,7 +7103,7 @@
 "drama",
 "crime"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106423/photo/747f0f1ddc57300c.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106423/photo/747f0f1ddc57300c/320.jpg",
 "runtime": 114,
@@ -7356,7 +7207,7 @@
 "genres_eiga": [
 "action"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106459/photo/2f86e8de1b129cb9.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106459/photo/2f86e8de1b129cb9/320.jpg",
 "rating": "G",
@@ -7577,7 +7428,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106525/photo/88c46dfe5e608d07.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106525/photo/88c46dfe5e608d07/320.jpg",
 "rating": "G",
@@ -7667,7 +7518,7 @@
 "genres_eiga": [
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106574/photo/f3d1f63de8f387d5.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106574/photo/f3d1f63de8f387d5/320.jpg",
 "rating": "R15+",
@@ -7690,7 +7541,7 @@
 "genres_eiga": [
 "documentary"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106576/photo/e87e7544a062f072.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106576/photo/e87e7544a062f072/320.jpg",
 "rating": "G",
@@ -7735,7 +7586,7 @@
 "genres_eiga": [
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106579/photo/e0f1ce9f6b8bfc94.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106579/photo/e0f1ce9f6b8bfc94/320.jpg",
 "rating": "G",
@@ -7798,19 +7649,19 @@
 "106586": {
 "country": "日本",
 "director": "城定秀夫",
-"fetched": "2026-12-26",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106586/photo/60208e3778c2cfe7.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106586/photo/60208e3778c2cfe7/320.jpg",
 "rating": "R15+",
 "runtime": 90,
 "scores": {
 "eiga": {
-"n": 32,
-"v": 3.2
+"n": 33,
+"v": 3.1
 }
 },
 "synopsis": "2022年に他界した漫画家・脚本家・映画監督の石井隆が遺した脚本を、「悪い夏」「名無し」などの城定秀夫監督が映画化。石井隆が1970年代に発表した劇画を自ら脚本化した物語をもとに、1人の女と彼女に魅入られた2人の男の切愛を描く。 とある撮影スタジオを訪れたサブカル雑誌編集長の村木は、週刊誌のスキャンダル記事で話題となっている人気女優・仁科陽子について、彼女が以前ヌードモデルだったこと、そして村木が発掘したことを質問されるが、覚えていないと答える。しかし村木は、その女優が3年前にモデル募集の広告を見て編集部に面接に訪れた、当時大学生だった土屋名美であることを知っていた。当時、お金を稼ぐためにはヌードモデルも辞さないと話す名美を、村木は帰宅させようとしたが、編集部にいたフリーカメラマンの川島が、村木が席を外した隙に彼女に襲いかかったのだった。怒った村木は川島を排除し、名美と心を通わせるようにな",
@@ -7846,7 +7697,7 @@
 "drama",
 "crime"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106593/photo/4006ecfe5df357fd.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106593/photo/4006ecfe5df357fd/320.jpg",
 "rating": "G",
@@ -7909,21 +7760,21 @@
 "106606": {
 "country": "オーストラリア",
 "director": "リーラ・バーギース",
-"fetched": "2026-12-26",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "anime",
 "action",
 "scifi"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106606/photo/23bb986e84d17f8c.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106606/photo/23bb986e84d17f8c/320.jpg",
 "rating": "G",
 "runtime": 87,
 "scores": {
 "eiga": {
-"n": 9,
-"v": 3.0
+"n": 10,
+"v": 2.9
 }
 },
 "synopsis": "キュートでカオスな宇宙を舞台に繰り広げられるクィアな物語を、ブラックユーモア満載で描いたSFアドベンチャーアニメ。 レズビアンが治める惑星クリトポリス。この星は数千年にわたり、伝説の武器ラブリュスを呼び出す力をもつクリトピアンの一族によって統治されてきたが、内気なプリンセス・サイラだけはその力を使うことができない。23歳の誕生日、サイラは賞金稼ぎのガールフレンド・キキから、「愛が重すぎる」とフラれてしまう。ショックのあまり部屋に閉じこもって泣きじゃくるサイラのもとに、かつて宇宙最強を誇ったストレート・ホワイト・メイリエンズから、キキを救いたければ宇宙一危険な惑星までラブリュスを持って来いと脅迫の電話がかかってくる。サイラはネット掲示板の情報を頼りに、自分の内に眠るラブリュスを解放するべく、パリピの惑星・Sクラブ17を目指すことになる。壊れかけの宇宙船に乗り込んだ彼女は、道中で出会ったミュー",
@@ -7971,7 +7822,7 @@
 "genres_eiga": [
 "action"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106626/photo/c6c5b33d3213b3dc.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106626/photo/c6c5b33d3213b3dc/320.jpg",
 "rating": "G",
@@ -8166,11 +8017,11 @@
 "106662": {
 "country": "日本",
 "director": "ミカ・トテチンスキー",
-"fetched": "2026-12-26",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "documentary"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106662/photo/d17213a773d9ec8a.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106662/photo/d17213a773d9ec8a/320.jpg",
 "rating": "G",
@@ -8253,7 +8104,7 @@
 "drama",
 "fantasy"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106680/photo/35bf41748a888148.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106680/photo/35bf41748a888148/320.jpg",
 "rating": "G",
@@ -8302,7 +8153,7 @@
 "romance",
 "crime"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106707/photo/cd5ca9372b7d5bcc.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106707/photo/cd5ca9372b7d5bcc/320.jpg",
 "runtime": 52,
@@ -8438,7 +8289,7 @@
 "genres_eiga": [
 "horror"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106741/photo/abcb10c4aab27b34.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106741/photo/abcb10c4aab27b34/320.jpg",
 "rating": "G",
@@ -8503,7 +8354,7 @@
 "genres_eiga": [
 "documentary"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106744/photo/32b10d2e0921e05c.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106744/photo/32b10d2e0921e05c/320.jpg",
 "rating": "G",
@@ -8641,7 +8492,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106783/photo/1c09ed0f7a2f3b58.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106783/photo/1c09ed0f7a2f3b58/320.jpg",
 "rating": "G",
@@ -8709,7 +8560,7 @@
 "genres_eiga": [
 "documentary"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106804/photo/1b043c6d1cdf7a27.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106804/photo/1b043c6d1cdf7a27/320.jpg",
 "rating": "G",
@@ -8777,7 +8628,7 @@
 "drama",
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106809/photo/0df0916e8c942209.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106809/photo/0df0916e8c942209/320.jpg",
 "rating": "G",
@@ -8800,7 +8651,7 @@
 "genres_eiga": [
 "documentary"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106814/photo/76d9668a814541ca.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106814/photo/76d9668a814541ca/320.jpg",
 "rating": "G",
@@ -8822,7 +8673,7 @@
 "genres_eiga": [
 "thriller"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106815/photo/82ea06629c1249ff.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106815/photo/82ea06629c1249ff/320.jpg",
 "rating": "PG12",
@@ -8845,7 +8696,7 @@
 "genres_eiga": [
 "documentary"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106819/photo/46d1720299692be6.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106819/photo/46d1720299692be6/320.jpg",
 "rating": "G",
@@ -8912,7 +8763,7 @@
 "genres_eiga": [
 "documentary"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106822/photo/955f9a42117171af.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106822/photo/955f9a42117171af/320.jpg",
 "runtime": 113,
@@ -8956,7 +8807,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106826/photo/a47cfcd756bd8aff.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106826/photo/a47cfcd756bd8aff/320.jpg",
 "rating": "G",
@@ -8979,7 +8830,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106828/photo/3452d363fc37b80f.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106828/photo/3452d363fc37b80f/320.jpg",
 "rating": "G",
@@ -9018,7 +8869,7 @@
 "genres_eiga": [
 "documentary"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106833/photo/ead51e44f7afc383.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106833/photo/ead51e44f7afc383/320.jpg",
 "rating": "G",
@@ -9040,7 +8891,7 @@
 "genres_eiga": [
 "documentary"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106834/photo/fe061e0e9558072b.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106834/photo/fe061e0e9558072b/320.jpg",
 "rating": "G",
@@ -9085,7 +8936,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106839/photo/3a47e21ca526c654.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106839/photo/3a47e21ca526c654/320.jpg",
 "runtime": 96,
@@ -9303,7 +9154,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106875/photo/7681e0b253af1f26.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106875/photo/7681e0b253af1f26/320.jpg",
 "rating": "G",
@@ -9382,7 +9233,7 @@
 "anime",
 "documentary"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106891/photo/6a9f9058801a4b2d.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106891/photo/6a9f9058801a4b2d/320.jpg",
 "rating": "PG12",
@@ -9466,11 +9317,11 @@
 "106915": {
 "country": "日本",
 "director": "大野諭史",
-"fetched": "2026-12-26",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "documentary"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106915/photo/8812e7a8db9c42ab.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106915/photo/8812e7a8db9c42ab/320.jpg",
 "rating": "G",
@@ -9836,12 +9687,12 @@
 "106973": {
 "country": "アメリカ",
 "director": "ブライアン・リンドストローム",
-"fetched": "2026-12-24",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "anime",
 "documentary"
 ],
-"last_seen": "2026-12-24",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/106973/photo/780006826bd6c820.jpg",
 "poster_small": "https://media.eiga.com/images/movie/106973/photo/780006826bd6c820/320.jpg",
 "rating": "PG12",
@@ -9889,7 +9740,7 @@
 "documentary",
 "music"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/107002/photo/baba1ef2e55f0ada.jpg",
 "poster_small": "https://media.eiga.com/images/movie/107002/photo/baba1ef2e55f0ada/320.jpg",
 "rating": "R15+",
@@ -9912,7 +9763,7 @@
 "genres_eiga": [
 "documentary"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/107005/photo/cc2b629a83eb3505.jpg",
 "poster_small": "https://media.eiga.com/images/movie/107005/photo/cc2b629a83eb3505/320.jpg",
 "rating": "G",
@@ -9929,7 +9780,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/107006/photo/f7f02682883d8b5b.jpg",
 "poster_small": "https://media.eiga.com/images/movie/107006/photo/f7f02682883d8b5b/320.jpg",
 "rating": "G",
@@ -9951,7 +9802,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/107011/photo/b040a2beea1825c5.jpg",
 "poster_small": "https://media.eiga.com/images/movie/107011/photo/b040a2beea1825c5/320.jpg",
 "rating": "PG12",
@@ -10014,7 +9865,7 @@
 "genres_eiga": [
 "documentary"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/107054/photo/ba37a2f0362aca69.jpg",
 "poster_small": "https://media.eiga.com/images/movie/107054/photo/ba37a2f0362aca69/320.jpg",
 "rating": "G",
@@ -10070,38 +9921,6 @@
 "title_en": "Monster Pabrik Rambut",
 "title_ja": "スリープ・ノー・モア 不眠工場",
 "year": 2026
-},
-"107075": {
-"country": "エジプト・フランス合作",
-"director": "ユーセフ・シャヒーン",
-"fetched": "2026-10-31",
-"genres_eiga": [],
-"last_seen": "2026-11-02",
-"poster": "https://media.eiga.com/images/movie/107075/photo/3d2be8c569f754e3.jpg",
-"poster_small": "https://media.eiga.com/images/movie/107075/photo/3d2be8c569f754e3/320.jpg",
-"runtime": 114,
-"scores": {},
-"synopsis": "アデュー・ボナパルトの作品情報。上映スケジュール、キャスト、あらすじ、映画レビュー、予告動画。",
-"title_en": "Al-Wadāʿ Yā Būnābart",
-"title_ja": "アデュー・ボナパルト",
-"year": 1984
-},
-"107076": {
-"country": "エジプト",
-"director": "ユーセフ・シャヒーン",
-"fetched": "2026-10-31",
-"genres_eiga": [
-"drama"
-],
-"last_seen": "2026-11-02",
-"poster": "https://media.eiga.com/images/movie/107076/photo/7d294d17caf0816a.jpg",
-"poster_small": "https://media.eiga.com/images/movie/107076/photo/7d294d17caf0816a/320.jpg",
-"runtime": 125,
-"scores": {},
-"synopsis": "エジプトの物語の作品情報。上映スケジュール、キャスト、あらすじ、映画レビュー、予告動画。",
-"title_en": "Hadouta Masriya",
-"title_ja": "エジプトの物語",
-"year": 1982
 },
 "107109": {
 "country": "日本",
@@ -10230,12 +10049,12 @@
 "107136": {
 "country": "スコットランド",
 "director": "アントニー・クルック",
-"fetched": "2026-12-26",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "documentary",
 "music"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/107136/photo/e36d8921b33286d2.jpg",
 "poster_small": "https://media.eiga.com/images/movie/107136/photo/e36d8921b33286d2/320.jpg",
 "runtime": 90,
@@ -10355,7 +10174,7 @@
 "genres_eiga": [
 "music"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/107148/photo/439b7b24b74d3cf8.jpg",
 "poster_small": "https://media.eiga.com/images/movie/107148/photo/439b7b24b74d3cf8/320.jpg",
 "rating": "G",
@@ -10510,7 +10329,7 @@
 "comedy",
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/107178/photo/670bf5ed9a97a5c7.jpg",
 "poster_small": "https://media.eiga.com/images/movie/107178/photo/670bf5ed9a97a5c7/320.jpg",
 "rating": "G",
@@ -10726,7 +10545,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/107202/photo/e26fe963f3a49ad1.jpg",
 "poster_small": "https://media.eiga.com/images/movie/107202/photo/e26fe963f3a49ad1/320.jpg",
 "runtime": 110,
@@ -10743,7 +10562,7 @@
 "genres_eiga": [
 "documentary"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/107205/photo/235059d02b1c565a.jpg",
 "poster_small": "https://media.eiga.com/images/movie/107205/photo/235059d02b1c565a/320.jpg",
 "rating": "G",
@@ -10765,7 +10584,7 @@
 "genres_eiga": [
 "documentary"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/107207/photo/a55e2ba128acb2a2.jpg",
 "poster_small": "https://media.eiga.com/images/movie/107207/photo/a55e2ba128acb2a2/320.jpg",
 "rating": "G",
@@ -10996,7 +10815,7 @@
 "genres_eiga": [
 "documentary"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/107263/photo/2606604f76aebb5c.jpg",
 "poster_small": "https://media.eiga.com/images/movie/107263/photo/2606604f76aebb5c/320.jpg",
 "rating": "G",
@@ -11346,11 +11165,11 @@
 "107311": {
 "country": "日本",
 "director": "有光文弥",
-"fetched": "2026-12-26",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "comedy"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/107311/photo/0e94d8be6bc1659c.jpg",
 "poster_small": "https://media.eiga.com/images/movie/107311/photo/0e94d8be6bc1659c/320.jpg",
 "runtime": 27,
@@ -11468,18 +11287,18 @@
 "107341": {
 "country": "日本",
 "director": "福澤克雄",
-"fetched": "2026-12-26",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/107341/photo/35e079f7521a2ce1.jpg",
 "poster_small": "https://media.eiga.com/images/movie/107341/photo/35e079f7521a2ce1/320.jpg",
 "rating": "G",
 "runtime": 148,
 "scores": {
 "eiga": {
-"n": 879,
+"n": 941,
 "v": 3.1
 }
 },
@@ -11494,7 +11313,7 @@
 "genres_eiga": [
 "documentary"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/107373/photo/fe577219d9a97be3.jpg",
 "poster_small": "https://media.eiga.com/images/movie/107373/photo/fe577219d9a97be3/320.jpg",
 "rating": "G",
@@ -11516,7 +11335,7 @@
 "genres_eiga": [
 "action"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "rating": "G",
@@ -11692,16 +11511,21 @@
 },
 "107434": {
 "country": "日本",
-"fetched": "2026-12-26",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "documentary"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/107434/photo/261d6d0be975902d.jpg",
 "poster_small": "https://media.eiga.com/images/movie/107434/photo/261d6d0be975902d/320.jpg",
 "rating": "G",
 "runtime": 91,
-"scores": {},
+"scores": {
+"eiga": {
+"n": 1,
+"v": 3.5
+}
+},
 "synopsis": "お笑いコンビ「ドンデコルテ」の仕事現場や日常生活に密着し、渡辺銀次の異常なまでの漫才へのこだわりと、行きすぎた行動の数々をとらえたフェイクドキュメンタリー。2026年8月にチャンネルNECOで放送されたテレビ番組「人間、銀次。」に未公開映像を盛り込んだディレクターズ・カット版をスクリーン上映する。 芸人たちのシェアハウス・益々荘に暮らす渡辺銀次。漫才を愛する彼のこだわりが部屋の随所に見られるなか、家主・益田康平（カゲヤマ）とのYouTubeチャンネル「それいけ益々荘」の撮影がおこなわれる。その後カメラは、渋谷よしもと漫才劇場への出演や各種取材に同行する。ステージを終えた銀次は、相方・小橋共作に鋭い言葉を投げかける。さらに、休日の2人にも密着。レトロ喫茶店や動物園、行きつけのデニムショップなどをめぐりながら穏やかな時間を過ごすが、そこでもまた、漫才への尽きることのない情熱が浮かび上がる。 漫",
 "title_ja": "ドンデコルテ THE MOVIE「人間、銀次。」ディレクターズ・カット版",
 "year": 2026
@@ -11936,7 +11760,7 @@
 "director": "フリッツ・ラング",
 "fetched": "2026-12-30",
 "genres_eiga": [],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "runtime": 90,
@@ -12104,7 +11928,7 @@
 "director": "フリッツ・ラング",
 "fetched": "2026-12-29",
 "genres_eiga": [],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "runtime": 88,
@@ -12117,13 +11941,18 @@
 "107631": {
 "country": "アメリカ",
 "director": "フリッツ・ラング",
-"fetched": "2026-12-22",
+"fetched": "2027-01-02",
 "genres_eiga": [],
-"last_seen": "2026-12-28",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "runtime": 105,
-"scores": {},
+"scores": {
+"eiga": {
+"n": 1,
+"v": 3.5
+}
+},
 "synopsis": "熱い夜の疼きの作品情報。上映スケジュール、キャスト、あらすじ、映画レビュー、予告動画。",
 "title_en": "Clash by Night",
 "title_ja": "熱い夜の疼き",
@@ -12221,7 +12050,7 @@
 "music",
 "stage"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/1140/photo/0dc4791cb6a9d0cf.jpg",
 "poster_small": "https://media.eiga.com/images/movie/1140/photo/0dc4791cb6a9d0cf/320.jpg",
 "rating": "G",
@@ -12245,7 +12074,7 @@
 "comedy",
 "suspense"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/12299/photo/8d7928a3fd44b3af.jpg",
 "poster_small": "https://media.eiga.com/images/movie/12299/photo/8d7928a3fd44b3af/320.jpg",
 "runtime": 80,
@@ -12267,7 +12096,7 @@
 "genres_eiga": [
 "comedy"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/1254/photo/283ea05ef8c05f81.jpg",
 "poster_small": "https://media.eiga.com/images/movie/1254/photo/283ea05ef8c05f81/320.jpg",
 "rating": "G",
@@ -12336,7 +12165,7 @@
 "genres_eiga": [
 "action"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/13254/photo/d7ec87762b3f0058.jpg",
 "poster_small": "https://media.eiga.com/images/movie/13254/photo/d7ec87762b3f0058/320.jpg",
 "runtime": 172,
@@ -12358,7 +12187,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/1340/photo/03af5656b0f62015.jpg",
 "poster_small": "https://media.eiga.com/images/movie/1340/photo/03af5656b0f62015/320.jpg",
 "runtime": 103,
@@ -12472,7 +12301,7 @@
 "genres_eiga": [
 "music"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/1465/photo/bf12104cabfaed83.jpg",
 "poster_small": "https://media.eiga.com/images/movie/1465/photo/bf12104cabfaed83/320.jpg",
 "runtime": 97,
@@ -12706,19 +12535,19 @@
 "17531": {
 "country": "アメリカ",
 "director": "デビッド・フィンチャー",
-"fetched": "2026-12-26",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "suspense",
 "thriller"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/17531/photo/9a234c51eae2e90a.jpg",
 "poster_small": "https://media.eiga.com/images/movie/17531/photo/9a234c51eae2e90a/320.jpg",
 "rating": "G",
 "runtime": 126,
 "scores": {
 "eiga": {
-"n": 410,
+"n": 413,
 "v": 4.0
 }
 },
@@ -12907,17 +12736,17 @@
 "20372": {
 "country": "日本",
 "director": "黒澤明",
-"fetched": "2026-12-26",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "suspense"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/20372/photo/08ca2eefd9d4ff6e.jpg",
 "poster_small": "https://media.eiga.com/images/movie/20372/photo/08ca2eefd9d4ff6e/320.jpg",
 "runtime": 143,
 "scores": {
 "eiga": {
-"n": 80,
+"n": 82,
 "v": 4.3
 }
 },
@@ -13168,11 +12997,11 @@
 "22716": {
 "country": "イタリア・フランス合作",
 "director": "ジュゼッペ・トルナトーレ",
-"fetched": "2026-12-26",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/22716/photo/78a0968de84263ed.jpg",
 "poster_small": "https://media.eiga.com/images/movie/22716/photo/78a0968de84263ed/320.jpg",
 "rating": "PG12",
@@ -13281,7 +13110,7 @@
 "director": "フリッツ・ラング",
 "fetched": "2026-12-29",
 "genres_eiga": [],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "runtime": 102,
@@ -13299,18 +13128,18 @@
 "25151": {
 "country": "アメリカ",
 "director": "ジョナサン・デミ",
-"fetched": "2026-12-26",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "crime"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/25151/photo/d1793168c337c47f.jpg",
 "poster_small": "https://media.eiga.com/images/movie/25151/photo/d1793168c337c47f/320.jpg",
 "rating": "PG12",
 "runtime": 118,
 "scores": {
 "eiga": {
-"n": 286,
+"n": 287,
 "v": 4.1
 }
 },
@@ -13372,7 +13201,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/26454/photo/949a8eae2087da98.jpg",
 "poster_small": "https://media.eiga.com/images/movie/26454/photo/949a8eae2087da98/320.jpg",
 "rating": "G",
@@ -13442,7 +13271,7 @@
 "drama",
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/27929/photo/794adbcfd8514fe0.jpg",
 "poster_small": "https://media.eiga.com/images/movie/27929/photo/794adbcfd8514fe0/320.jpg",
 "runtime": 104,
@@ -13503,7 +13332,7 @@
 "genres_eiga": [
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/28226/photo/251b5340508427c5.jpg",
 "poster_small": "https://media.eiga.com/images/movie/28226/photo/251b5340508427c5/320.jpg",
 "runtime": 134,
@@ -13697,18 +13526,18 @@
 "30584": {
 "country": "台湾・日本合作",
 "director": "エドワード・ヤン",
-"fetched": "2026-12-22",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2026-12-25",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/30584/photo/ef3a0b0aa20813d6.jpg",
 "poster_small": "https://media.eiga.com/images/movie/30584/photo/ef3a0b0aa20813d6/320.jpg",
 "rating": "G",
 "runtime": 173,
 "scores": {
 "eiga": {
-"n": 62,
+"n": 63,
 "v": 3.9
 }
 },
@@ -13768,7 +13597,7 @@
 "drama",
 "crime"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/31071/photo/897debccebc224d5.jpg",
 "poster_small": "https://media.eiga.com/images/movie/31071/photo/897debccebc224d5/320.jpg",
 "runtime": 120,
@@ -13834,7 +13663,7 @@
 "genres_eiga": [
 "stage"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/31509/photo/af9615bc4783383e.jpg",
 "poster_small": "https://media.eiga.com/images/movie/31509/photo/af9615bc4783383e/320.jpg",
 "runtime": 103,
@@ -13856,7 +13685,7 @@
 "genres_eiga": [
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/31576/photo/fb027a590676ad08.jpg",
 "poster_small": "https://media.eiga.com/images/movie/31576/photo/fb027a590676ad08/320.jpg",
 "rating": "G",
@@ -13897,7 +13726,7 @@
 "director": "アキ・カウリスマキ",
 "fetched": "2026-12-31",
 "genres_eiga": [],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/32290/photo/8787bcab3ee12073.jpg",
 "poster_small": "https://media.eiga.com/images/movie/32290/photo/8787bcab3ee12073/320.jpg",
 "runtime": 78,
@@ -13917,7 +13746,7 @@
 "director": "アキ・カウリスマキ",
 "fetched": "2026-12-31",
 "genres_eiga": [],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/32291/photo/95021fbc1b89afdb.jpg",
 "poster_small": "https://media.eiga.com/images/movie/32291/photo/95021fbc1b89afdb/320.jpg",
 "runtime": 94,
@@ -14026,7 +13855,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/34045/photo/d3332c2155727f32.jpg",
 "poster_small": "https://media.eiga.com/images/movie/34045/photo/d3332c2155727f32/320.jpg",
 "runtime": 78,
@@ -14190,7 +14019,7 @@
 "director": "吉田喜重",
 "fetched": "2026-12-30",
 "genres_eiga": [],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/34455/photo/41957af532c0b2c8.jpg",
 "poster_small": "https://media.eiga.com/images/movie/34455/photo/41957af532c0b2c8/320.jpg",
 "runtime": 112,
@@ -14368,7 +14197,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "runtime": 110,
@@ -14496,7 +14325,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "runtime": 83,
@@ -14517,7 +14346,7 @@
 "genres_eiga": [
 "comedy"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "runtime": 89,
@@ -14620,7 +14449,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/35283/photo/4d3735be6c15add4.jpg",
 "poster_small": "https://media.eiga.com/images/movie/35283/photo/4d3735be6c15add4/320.jpg",
 "runtime": 99,
@@ -14699,7 +14528,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "rating": "R18+",
@@ -14784,7 +14613,7 @@
 "director": "神代辰巳",
 "fetched": "2026-12-28",
 "genres_eiga": [],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "runtime": 94,
@@ -14845,7 +14674,7 @@
 "genres_eiga": [
 "comedy"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "runtime": 87,
@@ -14908,7 +14737,7 @@
 "anime",
 "scifi"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/36017/photo/6317546e8ebcb9db.jpg",
 "poster_small": "https://media.eiga.com/images/movie/36017/photo/6317546e8ebcb9db/320.jpg",
 "runtime": 130,
@@ -15197,7 +15026,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/36799/photo/09d741a28675c848.jpg",
 "poster_small": "https://media.eiga.com/images/movie/36799/photo/09d741a28675c848/320.jpg",
 "runtime": 113,
@@ -15273,7 +15102,7 @@
 "director": "山本薩夫",
 "fetched": "2026-12-28",
 "genres_eiga": [],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "runtime": 93,
@@ -15588,7 +15417,7 @@
 "genres_eiga": [
 "comedy"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "runtime": 81,
@@ -15723,7 +15552,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/37768/photo/80cdc6f30beb6f23.jpg",
 "poster_small": "https://media.eiga.com/images/movie/37768/photo/80cdc6f30beb6f23/320.jpg",
 "runtime": 115,
@@ -15824,7 +15653,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/37867/photo/e5579bc0e44d9344.jpg",
 "poster_small": "https://media.eiga.com/images/movie/37867/photo/e5579bc0e44d9344/320.jpg",
 "runtime": 144,
@@ -16029,7 +15858,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/38069/photo/2eb7d9b0e2acf8a0.jpg",
 "poster_small": "https://media.eiga.com/images/movie/38069/photo/2eb7d9b0e2acf8a0/320.jpg",
 "runtime": 135,
@@ -16187,7 +16016,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "runtime": 110,
@@ -16225,7 +16054,7 @@
 "genres_eiga": [
 "history"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "runtime": 181,
@@ -16289,7 +16118,7 @@
 "genres_eiga": [
 "history"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/38592/photo/b7896fc87c043cc1.jpg",
 "poster_small": "https://media.eiga.com/images/movie/38592/photo/b7896fc87c043cc1/320.jpg",
 "runtime": 83,
@@ -16396,7 +16225,7 @@
 "genres_eiga": [
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/38684/photo/ce6fcd9933b16ccd.jpg",
 "poster_small": "https://media.eiga.com/images/movie/38684/photo/ce6fcd9933b16ccd/320.jpg",
 "runtime": 124,
@@ -16438,7 +16267,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "runtime": 84,
@@ -16520,7 +16349,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/38976/photo/331d3699dbaecbd0.jpg",
 "poster_small": "https://media.eiga.com/images/movie/38976/photo/331d3699dbaecbd0/320.jpg",
 "runtime": 118,
@@ -16801,7 +16630,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/39580/photo/2ea19135b40d2906.jpg",
 "poster_small": "https://media.eiga.com/images/movie/39580/photo/2ea19135b40d2906/320.jpg",
 "runtime": 108,
@@ -16865,7 +16694,7 @@
 "genres_eiga": [
 "comedy"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/39659/photo/5360df6018b315c0.jpg",
 "poster_small": "https://media.eiga.com/images/movie/39659/photo/5360df6018b315c0/320.jpg",
 "runtime": 86,
@@ -17025,6 +16854,27 @@
 "synopsis": "ラストソング（1994）の作品情報。上映スケジュール、キャスト、あらすじ、映画レビュー、予告動画。",
 "title_ja": "ラストソング（1994）",
 "year": 1994
+},
+"40069": {
+"country": "日本",
+"director": "勅使河原宏",
+"fetched": "2027-01-02",
+"genres_eiga": [
+"drama"
+],
+"last_seen": "2027-01-02",
+"poster": "https://media.eiga.com/images/movie/noimg.png",
+"poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
+"runtime": 135,
+"scores": {
+"eiga": {
+"n": 8,
+"v": 3.8
+}
+},
+"synopsis": "織田信長、そして豊臣秀吉に茶頭として仕えた千利休の生涯を描く。野上彌生子原作の小説『秀吉と利休』の映画化で、脚本・監督は「アントニー・ガウディー」の勅使河原宏、共同脚本は赤瀬川原平、撮影は「226」の森田富士郎がそれぞれ担当。",
+"title_ja": "利休",
+"year": 1989
 },
 "40089": {
 "country": "日本",
@@ -17188,7 +17038,7 @@
 "romance",
 "scifi"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/40893/photo/81cc23cd9a17d189.jpg",
 "poster_small": "https://media.eiga.com/images/movie/40893/photo/81cc23cd9a17d189/320.jpg",
 "runtime": 115,
@@ -17280,26 +17130,26 @@
 "title_ja": "ULTRAMAN（2004）",
 "year": 2004
 },
-"41289": {
+"41297": {
 "country": "日本",
-"director": "君塚良一",
-"fetched": "2026-10-28",
+"director": "白石晃士",
+"fetched": "2027-01-02",
 "genres_eiga": [
-"drama",
-"crime"
+"horror",
+"documentary"
 ],
-"last_seen": "2026-11-02",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
-"runtime": 116,
+"runtime": 115,
 "scores": {
 "eiga": {
-"n": 58,
-"v": 2.7
+"n": 19,
+"v": 3.6
 }
 },
-"synopsis": "「踊る大捜査線」シリーズで柳葉敏郎が演じる人気キャラクター、室井慎次を主人公に描くスピンオフ映画。 2005年2月、室井管理官は新宿で発生した殺人事件の捜査本部長を務めるが、捜査中に被疑者が逃走して車にはねられ、死亡してしまう。被疑者の母は過剰な取り調べがあったとして刑事告訴し、室井は逮捕される。警察の不正を暴くという大義名分で徹底的に室井を追い詰めていく敏腕弁護士・灰島と、室井を救おうと奮闘する若手弁護士・小原。さらに警察庁と警視庁の確執も絡み、事態は最悪の状況へと展開していく。捜査に対する室井の姿勢に心を動かされた新宿北署の刑事・工藤らは、引き続き殺人事件の真相を追うが……。 柳葉敏郎、真矢みき、筧利夫らシリーズでおなじみのキャストのほか、若手弁護士・小原を田中麗奈、敏腕弁護士・灰島を八嶋智人、新宿北署の刑事・工藤を哀川翔が演じた。これまで同シリーズで脚本を手がけてきた君塚良一が監督・",
-"title_ja": "容疑者 室井慎次",
+"synopsis": "ひとりの怪奇実話作家が「呪い」をテーマにしたドキュメンタリーを完成させた後、謎の失踪を遂げた。自宅は全焼し、焼け跡からは作家の妻の焼死体が発見されたが、本人は今も行方不明のまま。彼が遺した作品を一年がかりで検証して完成させたホラー映画。プロデューサーは、「リング」「呪怨」シリーズの一瀬隆重。",
+"title_ja": "ノロイ",
 "year": 2005
 },
 "41432": {
@@ -17520,7 +17370,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/41742/photo/f7bb13576f1da38f.jpg",
 "poster_small": "https://media.eiga.com/images/movie/41742/photo/f7bb13576f1da38f/320.jpg",
 "runtime": 117,
@@ -17544,7 +17394,7 @@
 "romance",
 "crime"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/41768/photo/fecdf2190e9f9039.jpg",
 "poster_small": "https://media.eiga.com/images/movie/41768/photo/fecdf2190e9f9039/320.jpg",
 "runtime": 103,
@@ -17566,7 +17416,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/41910/photo/2362287ad457bb9a.jpg",
 "poster_small": "https://media.eiga.com/images/movie/41910/photo/2362287ad457bb9a/320.jpg",
 "runtime": 117,
@@ -17656,7 +17506,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/42132/photo/6bea08a764fcf5e9.jpg",
 "poster_small": "https://media.eiga.com/images/movie/42132/photo/6bea08a764fcf5e9/320.jpg",
 "rating": "G",
@@ -17679,7 +17529,7 @@
 "genres_eiga": [
 "crime"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "scores": {
@@ -17747,7 +17597,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/42516/photo/6168a6d7a77a8ea3.jpg",
 "poster_small": "https://media.eiga.com/images/movie/42516/photo/6168a6d7a77a8ea3/320.jpg",
 "scores": {},
@@ -17786,7 +17636,7 @@
 "drama",
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/43025/photo/b4408f48da73693c.jpg",
 "poster_small": "https://media.eiga.com/images/movie/43025/photo/b4408f48da73693c/320.jpg",
 "runtime": 119,
@@ -17808,7 +17658,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/43083/photo/ac4e15aa06e49fc7.jpg",
 "poster_small": "https://media.eiga.com/images/movie/43083/photo/ac4e15aa06e49fc7/320.jpg",
 "rating": "PG12",
@@ -17850,7 +17700,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/43174/photo/ef4ec1cd37053881.jpg",
 "poster_small": "https://media.eiga.com/images/movie/43174/photo/ef4ec1cd37053881/320.jpg",
 "runtime": 84,
@@ -17872,7 +17722,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/43177/photo/9f9c8286c1fe4711.jpg",
 "poster_small": "https://media.eiga.com/images/movie/43177/photo/9f9c8286c1fe4711/320.jpg",
 "runtime": 106,
@@ -17896,7 +17746,7 @@
 "romance",
 "music"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/43186/photo/a0d8f7cd00c9f8b4.jpg",
 "poster_small": "https://media.eiga.com/images/movie/43186/photo/a0d8f7cd00c9f8b4/320.jpg",
 "runtime": 84,
@@ -17918,7 +17768,7 @@
 "genres_eiga": [
 "action"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "scores": {},
@@ -17975,7 +17825,7 @@
 "genres_eiga": [
 "thriller"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "scores": {
@@ -17992,11 +17842,11 @@
 "43519": {
 "country": "台湾",
 "director": "ツァイ・ミンリャン",
-"fetched": "2026-12-15",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2026-12-21",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/43519/photo/f6b7e366f6d15bf0.jpg",
 "poster_small": "https://media.eiga.com/images/movie/43519/photo/f6b7e366f6d15bf0/320.jpg",
 "runtime": 115,
@@ -18297,7 +18147,7 @@
 "genres_eiga": [
 "horror"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "runtime": 134,
@@ -18315,11 +18165,11 @@
 "45190": {
 "country": "アメリカ",
 "director": "フリッツ・ラング",
-"fetched": "2026-12-25",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "runtime": 92,
@@ -18366,7 +18216,7 @@
 "genres_eiga": [
 "suspense"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "runtime": 80,
@@ -18429,7 +18279,7 @@
 "drama",
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/46077/photo/0d0ed28c8ef9a7db.jpg",
 "poster_small": "https://media.eiga.com/images/movie/46077/photo/0d0ed28c8ef9a7db/320.jpg",
 "scores": {
@@ -18450,7 +18300,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "scores": {
@@ -18558,7 +18408,7 @@
 "romance",
 "stage"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/46665/photo/b45382792f50da7b.jpg",
 "poster_small": "https://media.eiga.com/images/movie/46665/photo/b45382792f50da7b/320.jpg",
 "rating": "PG12",
@@ -18670,7 +18520,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/4703/photo/a4b07d110b9643b1.jpg",
 "poster_small": "https://media.eiga.com/images/movie/4703/photo/a4b07d110b9643b1/320.jpg",
 "runtime": 62,
@@ -18708,7 +18558,7 @@
 "genres_eiga": [
 "mystery"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "scores": {
@@ -18815,7 +18665,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/47641/photo/1a7ea746c14e627d.jpg",
 "poster_small": "https://media.eiga.com/images/movie/47641/photo/1a7ea746c14e627d/320.jpg",
 "runtime": 108,
@@ -19077,7 +18927,7 @@
 "genres_eiga": [
 "horror"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/48629/photo/c4cf675b578d0424.jpg",
 "poster_small": "https://media.eiga.com/images/movie/48629/photo/c4cf675b578d0424/320.jpg",
 "rating": "R18+",
@@ -19302,7 +19152,7 @@
 "genres_eiga": [
 "stage"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/49706/photo/e72977f69a7fb306.jpg",
 "poster_small": "https://media.eiga.com/images/movie/49706/photo/e72977f69a7fb306/320.jpg",
 "scores": {
@@ -19359,7 +19209,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/49890/photo/fc201091b37b51a5.jpg",
 "poster_small": "https://media.eiga.com/images/movie/49890/photo/fc201091b37b51a5/320.jpg",
 "rating": "G",
@@ -19382,7 +19232,7 @@
 "genres_eiga": [
 "action"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/49995/photo/6e1e7d201f221f1e.jpg",
 "poster_small": "https://media.eiga.com/images/movie/49995/photo/6e1e7d201f221f1e/320.jpg",
 "runtime": 86,
@@ -19486,7 +19336,7 @@
 "comedy",
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/50561/photo/201454f553d885b5.jpg",
 "poster_small": "https://media.eiga.com/images/movie/50561/photo/201454f553d885b5/320.jpg",
 "runtime": 113,
@@ -19616,7 +19466,7 @@
 "genres_eiga": [
 "documentary"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/51482/photo/1c4dd3924985cbd7.jpg",
 "poster_small": "https://media.eiga.com/images/movie/51482/photo/1c4dd3924985cbd7/320.jpg",
 "runtime": 85,
@@ -19638,7 +19488,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/51589/photo/ff4526aa424d81a5.jpg",
 "poster_small": "https://media.eiga.com/images/movie/51589/photo/ff4526aa424d81a5/320.jpg",
 "runtime": 146,
@@ -19723,7 +19573,7 @@
 "director": "フリッツ・ラング",
 "fetched": "2026-12-31",
 "genres_eiga": [],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "scores": {
@@ -19872,24 +19722,45 @@
 "52851": {
 "country": "アメリカ",
 "director": "フリッツ・ラング",
-"fetched": "2026-12-23",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "thriller",
 "mystery"
 ],
-"last_seen": "2026-12-29",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "scores": {
 "eiga": {
 "n": 1,
-"v": 2.5
+"v": 4.0
 }
 },
 "synopsis": "「真紅の街」「窓の女」などスリラー製作プロの観あるダイアナ・プロダクションの作品で、ウォルター・ウェンジャー製作、フリッツ・ラング監督、ジョーン・ベネット主演に成ること右記2映画と同様である。原作はルーファス・キングの探偵小説で、シルヴィア・リチャーズが脚色している。撮影は「肉体と幻想」のスタンリー・コルテス、音楽は「失われた週末」「赤い家」のミクロス・ローザが作曲した1948年度作品。主演し1人は「捕われた心」の英国俳優マイケル・レッドグレイヴで「聖処女」「追憶(1941)」のアン・リヴェア「凡て此世も天国も」のバーバラ・オニール、ナタリー・シェーファー等が助演する。",
 "title_en": "Secret Beyond the Door",
 "title_ja": "扉の陰の秘密",
 "year": 1948
+},
+"53105": {
+"country": "アメリカ",
+"director": "フランク・ダラボン",
+"fetched": "2027-01-02",
+"genres_eiga": [],
+"last_seen": "2027-01-02",
+"poster": "https://media.eiga.com/images/movie/53105/photo/6ad3b00be5c632d2.jpg",
+"poster_small": "https://media.eiga.com/images/movie/53105/photo/6ad3b00be5c632d2/320.jpg",
+"rating": "G",
+"runtime": 125,
+"scores": {
+"eiga": {
+"n": 296,
+"v": 3.5
+}
+},
+"synopsis": "「ショーシャンクの空に」「グリーンマイル」でスティーブン・キングの世界を見事に映画化したフランク・ダラボン監督が、映像化不可能と言われていたキングの傑作中篇「霧」に挑んだ意欲作。激しい嵐が過ぎ去った町に不気味な深い霧が立ち込め、住民たちは身動きが取れなくなってしまう。やがて霧の中に潜んだ正体不明の生物が彼らを襲いはじめ……。原作とは異なる衝撃のラストが全米公開時に大きな話題を呼んだ。",
+"title_en": "The Mist",
+"title_ja": "ミスト",
+"year": 2007
 },
 "53280": {
 "country": "ロシア・日本合作",
@@ -19898,7 +19769,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/53280/photo/68453b9e47ec86c7.jpg",
 "poster_small": "https://media.eiga.com/images/movie/53280/photo/68453b9e47ec86c7/320.jpg",
 "runtime": 94,
@@ -20063,7 +19934,7 @@
 "drama",
 "music"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/54331/photo/cc62b8e1d5a318c1.jpg",
 "poster_small": "https://media.eiga.com/images/movie/54331/photo/cc62b8e1d5a318c1/320.jpg",
 "rating": "G",
@@ -20086,7 +19957,7 @@
 "mystery",
 "crime"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/54361/photo/0a41e66ab094d6da.jpg",
 "poster_small": "https://media.eiga.com/images/movie/54361/photo/0a41e66ab094d6da/320.jpg",
 "runtime": 139,
@@ -20221,7 +20092,7 @@
 "drama",
 "music"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/55277/photo/797012fcb9d0b76a.jpg",
 "poster_small": "https://media.eiga.com/images/movie/55277/photo/797012fcb9d0b76a/320.jpg",
 "rating": "G",
@@ -20289,7 +20160,7 @@
 "genres_eiga": [
 "anime"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/55770/photo/83a19fdbe0babc1b.jpg",
 "poster_small": "https://media.eiga.com/images/movie/55770/photo/83a19fdbe0babc1b/320.jpg",
 "rating": "G",
@@ -20405,7 +20276,7 @@
 "genres_eiga": [
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/55905/photo/b51539280c2dbe2a.jpg",
 "poster_small": "https://media.eiga.com/images/movie/55905/photo/b51539280c2dbe2a/320.jpg",
 "rating": "PG12",
@@ -20511,7 +20382,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/57069/photo/7b18f6c0b83feab6.jpg",
 "poster_small": "https://media.eiga.com/images/movie/57069/photo/7b18f6c0b83feab6/320.jpg",
 "runtime": 81,
@@ -20604,7 +20475,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/57822/photo/347ba2434e9d74b3.jpg",
 "poster_small": "https://media.eiga.com/images/movie/57822/photo/347ba2434e9d74b3/320.jpg",
 "runtime": 93,
@@ -20682,7 +20553,7 @@
 "genres_eiga": [
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/5883/photo/d001f83bcc16c57a.jpg",
 "poster_small": "https://media.eiga.com/images/movie/5883/photo/d001f83bcc16c57a/320.jpg",
 "rating": "G",
@@ -20705,7 +20576,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "scores": {},
@@ -20863,27 +20734,6 @@
 "title_ja": "百万円貰ったら",
 "year": 1932
 },
-"63396": {
-"country": "アメリカ",
-"director": "ノーマン・Z・マクロード",
-"fetched": "2026-10-30",
-"genres_eiga": [
-"comedy"
-],
-"last_seen": "2026-11-02",
-"poster": "https://media.eiga.com/images/movie/noimg.png",
-"poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
-"scores": {
-"eiga": {
-"n": 1,
-"v": 1.5
-}
-},
-"synopsis": "ルイス・キャロル作の名高い寓意的童話を映画化したもので、「唄へ！踊れ！(1933)」を書き下ろしたジョセフ・Ｌ・マンキーウィッツがフォックス者で最近監督者として活躍しているウィリアム・キャメロン・メンジースと共同して脚色し「御冗談でしョ」「ママはパパが好き」のノーマン・Ｚ・マクロードが監督にあたり、「我輩はカモである」「ビール万歳」のヘンリー・シャープと「ブロンド・ヴィナス」のバート・グレノンが共同撮影した。マスク及び衣装は原著初版の挿し絵に基づいてウォーリー・ウェストモアとニュート・ジョーンズが調整し、作曲はディミトリ・ティオムキンが担当している。主役アリスには「腕白大将」「たそがれの女」に主演したシャーロット・ヘンリーが抜擢されて扮し、「ある日曜日の午後」のゲイリー・クーパー、「王様ごっこ」のエドナ・メイ・オリヴァー及びルイズ・ファゼンダ、「恋の凱歌」のアリソン・スキップワース、「荒浪",
-"title_en": "Alice in Wonderland",
-"title_ja": "不思議の国のアリス（1933）",
-"year": 1933
-},
 "63527": {
 "country": "アメリカ",
 "director": "ジョージ・D・ベイカー",
@@ -20959,7 +20809,7 @@
 "genres_eiga": [
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/65748/photo/96d138a8cd1a2dce.jpg",
 "poster_small": "https://media.eiga.com/images/movie/65748/photo/96d138a8cd1a2dce/320.jpg",
 "runtime": 144,
@@ -21019,7 +20869,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/66974/photo/6faaad0b1ef45db1.jpg",
 "poster_small": "https://media.eiga.com/images/movie/66974/photo/6faaad0b1ef45db1/320.jpg",
 "runtime": 104,
@@ -21041,7 +20891,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "scores": {
@@ -21058,11 +20908,11 @@
 "67088": {
 "country": "ドイツ",
 "director": "フリッツ・ラング",
-"fetched": "2026-12-24",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2026-12-30",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "runtime": 156,
@@ -21079,7 +20929,7 @@
 "genres_eiga": [
 "stage"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/67157/photo/92d02b9ce66429a1.jpg",
 "poster_small": "https://media.eiga.com/images/movie/67157/photo/92d02b9ce66429a1/320.jpg",
 "runtime": 117,
@@ -21101,7 +20951,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "runtime": 122,
@@ -21123,7 +20973,7 @@
 "genres_eiga": [
 "crime"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "scores": {},
@@ -21242,7 +21092,7 @@
 "director": "田中徳三",
 "fetched": "2026-12-31",
 "genres_eiga": [],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "runtime": 89,
@@ -21375,7 +21225,7 @@
 "comedy",
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "runtime": 84,
@@ -21635,7 +21485,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/noimg.png",
 "poster_small": "https://media.eiga.com/images/movie/noimg/320.png",
 "runtime": 122,
@@ -21820,7 +21670,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/72960/photo/1f14653a59398d08.jpg",
 "poster_small": "https://media.eiga.com/images/movie/72960/photo/1f14653a59398d08/320.jpg",
 "runtime": 99,
@@ -22078,7 +21928,7 @@
 "genres_eiga": [
 "music"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/77186/photo/b1abcfb595f91a71.jpg",
 "poster_small": "https://media.eiga.com/images/movie/77186/photo/b1abcfb595f91a71/320.jpg",
 "rating": "G",
@@ -22121,7 +21971,7 @@
 "genres_eiga": [
 "documentary"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/77375/photo/f47a92f49dba228e.jpg",
 "poster_small": "https://media.eiga.com/images/movie/77375/photo/f47a92f49dba228e/320.jpg",
 "runtime": 90,
@@ -22140,7 +21990,7 @@
 "director": "リム・カーワイ",
 "fetched": "2026-12-30",
 "genres_eiga": [],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/77497/photo/e955f21552b65486.jpg",
 "poster_small": "https://media.eiga.com/images/movie/77497/photo/e955f21552b65486/320.jpg",
 "runtime": 98,
@@ -22162,7 +22012,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/77498/photo/508b7de6bc1608ef.jpg",
 "poster_small": "https://media.eiga.com/images/movie/77498/photo/508b7de6bc1608ef/320.jpg",
 "runtime": 93,
@@ -22320,7 +22170,7 @@
 "genres_eiga": [
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/78305/photo/0d87aee6c82a5c6c.jpg",
 "poster_small": "https://media.eiga.com/images/movie/78305/photo/0d87aee6c82a5c6c/320.jpg",
 "runtime": 103,
@@ -22360,11 +22210,11 @@
 "78310": {
 "country": "イタリア",
 "director": "ジュゼッペ・トルナトーレ",
-"fetched": "2026-12-26",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "mystery"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/78310/photo/a9e222428a25fc0d.jpg",
 "poster_small": "https://media.eiga.com/images/movie/78310/photo/a9e222428a25fc0d/320.jpg",
 "rating": "PG12",
@@ -22431,7 +22281,7 @@
 "genres_eiga": [
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/7877/photo/e960c8fdaf02b9ce.jpg",
 "poster_small": "https://media.eiga.com/images/movie/7877/photo/e960c8fdaf02b9ce/320.jpg",
 "runtime": 92,
@@ -22769,7 +22619,7 @@
 "comedy",
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/80260/photo/af6d87b613c691b9.jpg",
 "poster_small": "https://media.eiga.com/images/movie/80260/photo/af6d87b613c691b9/320.jpg",
 "runtime": 85,
@@ -22789,7 +22639,7 @@
 "director": "ビル・ポーラッド",
 "fetched": "2027-01-01",
 "genres_eiga": [],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/80329/photo/034741ea4ee006a1.jpg",
 "poster_small": "https://media.eiga.com/images/movie/80329/photo/034741ea4ee006a1/320.jpg",
 "rating": "PG12",
@@ -23260,7 +23110,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/83451/photo/1c4ae795a252e2c6.jpg",
 "poster_small": "https://media.eiga.com/images/movie/83451/photo/1c4ae795a252e2c6/320.jpg",
 "rating": "G",
@@ -23282,7 +23132,7 @@
 "genres_eiga": [
 "anime"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/83456/photo/ee0be299c1eb3551.jpg",
 "poster_small": "https://media.eiga.com/images/movie/83456/photo/ee0be299c1eb3551/320.jpg",
 "rating": "G",
@@ -23433,7 +23283,7 @@
 "drama",
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/85779/photo/808e2a015b2bea0f.jpg",
 "poster_small": "https://media.eiga.com/images/movie/85779/photo/808e2a015b2bea0f/320.jpg",
 "rating": "G",
@@ -23594,7 +23444,7 @@
 "genres_eiga": [
 "music"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/86306/photo/3ebcbf58dbba2e4e.jpg",
 "poster_small": "https://media.eiga.com/images/movie/86306/photo/3ebcbf58dbba2e4e/320.jpg",
 "rating": "G",
@@ -23641,7 +23491,7 @@
 "anime",
 "action"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/86565/photo/f60bf3ed8a12fa1e.jpg",
 "poster_small": "https://media.eiga.com/images/movie/86565/photo/f60bf3ed8a12fa1e/320.jpg",
 "rating": "G",
@@ -23663,7 +23513,7 @@
 "genres_eiga": [
 "anime"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/86697/photo/f58da1078a9c034c.jpg",
 "poster_small": "https://media.eiga.com/images/movie/86697/photo/f58da1078a9c034c/320.jpg",
 "rating": "G",
@@ -23745,7 +23595,7 @@
 "genres_eiga": [
 "anime"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/87240/photo/b533130ac4b7c368.jpg",
 "poster_small": "https://media.eiga.com/images/movie/87240/photo/b533130ac4b7c368/320.jpg",
 "rating": "G",
@@ -23767,7 +23617,7 @@
 "genres_eiga": [
 "anime"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/87241/photo/efb23819a0b6d3f7.jpg",
 "poster_small": "https://media.eiga.com/images/movie/87241/photo/efb23819a0b6d3f7/320.jpg",
 "rating": "G",
@@ -23836,7 +23686,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/87599/photo/cc2a5ddbd7bada7e.jpg",
 "poster_small": "https://media.eiga.com/images/movie/87599/photo/cc2a5ddbd7bada7e/320.jpg",
 "rating": "G",
@@ -24038,7 +23888,7 @@
 "music",
 "history"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/89230/photo/76429d58a335ef67.jpg",
 "poster_small": "https://media.eiga.com/images/movie/89230/photo/76429d58a335ef67/320.jpg",
 "rating": "G",
@@ -24061,7 +23911,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/89421/photo/e3c5665e737fd878.jpg",
 "poster_small": "https://media.eiga.com/images/movie/89421/photo/e3c5665e737fd878/320.jpg",
 "rating": "PG12",
@@ -24084,7 +23934,7 @@
 "genres_eiga": [
 "anime"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/89431/photo/3bb302b350080f0a.jpg",
 "poster_small": "https://media.eiga.com/images/movie/89431/photo/3bb302b350080f0a/320.jpg",
 "rating": "G",
@@ -24127,7 +23977,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/89825/photo/e9b5166b01086463.jpg",
 "poster_small": "https://media.eiga.com/images/movie/89825/photo/e9b5166b01086463/320.jpg",
 "runtime": 90,
@@ -24167,7 +24017,7 @@
 "anime",
 "scifi"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/89835/photo/946799a71dd221e9.jpg",
 "poster_small": "https://media.eiga.com/images/movie/89835/photo/946799a71dd221e9/320.jpg",
 "rating": "G",
@@ -24319,7 +24169,7 @@
 "director": "タル・ベーラ",
 "fetched": "2027-01-01",
 "genres_eiga": [],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/90630/photo/7b3304116df8a6e0.jpg",
 "poster_small": "https://media.eiga.com/images/movie/90630/photo/7b3304116df8a6e0/320.jpg",
 "runtime": 438,
@@ -24588,7 +24438,7 @@
 "genres_eiga": [
 "documentary"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/91915/photo/16818c1577cebd76.jpg",
 "poster_small": "https://media.eiga.com/images/movie/91915/photo/16818c1577cebd76/320.jpg",
 "rating": "G",
@@ -24689,7 +24539,7 @@
 "director": "翁長裕",
 "fetched": "2026-12-31",
 "genres_eiga": [],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/92665/photo/90d01d09c0c02530.jpg",
 "poster_small": "https://media.eiga.com/images/movie/92665/photo/90d01d09c0c02530/320.jpg",
 "rating": "G",
@@ -24800,7 +24650,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/92725/photo/d612695b8c0b70a0.jpg",
 "poster_small": "https://media.eiga.com/images/movie/92725/photo/d612695b8c0b70a0/320.jpg",
 "runtime": 148,
@@ -25052,7 +24902,7 @@
 "genres_eiga": [
 "anime"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/94058/photo/efc2e191413bb333.jpg",
 "poster_small": "https://media.eiga.com/images/movie/94058/photo/efc2e191413bb333/320.jpg",
 "rating": "G",
@@ -25442,7 +25292,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/96003/photo/8605ab90a9a092d3.jpg",
 "poster_small": "https://media.eiga.com/images/movie/96003/photo/8605ab90a9a092d3/320.jpg",
 "runtime": 121,
@@ -25464,7 +25314,7 @@
 "genres_eiga": [
 "documentary"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/96004/photo/15924fc2e4ff3648.jpg",
 "poster_small": "https://media.eiga.com/images/movie/96004/photo/15924fc2e4ff3648/320.jpg",
 "runtime": 105,
@@ -25487,7 +25337,7 @@
 "drama",
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/96005/photo/57b438fe2967eac3.jpg",
 "poster_small": "https://media.eiga.com/images/movie/96005/photo/57b438fe2967eac3/320.jpg",
 "runtime": 128,
@@ -25533,7 +25383,7 @@
 "genres_eiga": [
 "anime"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/96352/photo/3986e3dae1b52fa9.jpg",
 "poster_small": "https://media.eiga.com/images/movie/96352/photo/3986e3dae1b52fa9/320.jpg",
 "rating": "G",
@@ -25577,7 +25427,7 @@
 "genres_eiga": [
 "action"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/96426/photo/6d5a6108059c1317.jpg",
 "poster_small": "https://media.eiga.com/images/movie/96426/photo/6d5a6108059c1317/320.jpg",
 "rating": "G",
@@ -25712,7 +25562,7 @@
 "genres_eiga": [
 "action"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/96903/photo/be97daa4240fb283.jpg",
 "poster_small": "https://media.eiga.com/images/movie/96903/photo/be97daa4240fb283/320.jpg",
 "rating": "G",
@@ -25736,7 +25586,7 @@
 "romance",
 "fantasy"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/96941/photo/278175ce7fa1b03f.jpg",
 "poster_small": "https://media.eiga.com/images/movie/96941/photo/278175ce7fa1b03f/320.jpg",
 "rating": "G",
@@ -25781,7 +25631,7 @@
 "genres_eiga": [
 "anime"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/97304/photo/719ad46c06d1f36c.jpg",
 "poster_small": "https://media.eiga.com/images/movie/97304/photo/719ad46c06d1f36c/320.jpg",
 "rating": "G",
@@ -25845,7 +25695,7 @@
 "director": "アンソニー・ルッソ",
 "fetched": "2027-01-01",
 "genres_eiga": [],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/97593/photo/69263062be3d939f.jpg",
 "poster_small": "https://media.eiga.com/images/movie/97593/photo/69263062be3d939f/320.jpg",
 "rating": "G",
@@ -25864,11 +25714,11 @@
 "97777": {
 "country": "スイス",
 "director": "ラモン・チュルヒャー",
-"fetched": "2026-12-26",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "action"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/97777/photo/b7daf5ee967b5063.jpg",
 "poster_small": "https://media.eiga.com/images/movie/97777/photo/b7daf5ee967b5063/320.jpg",
 "rating": "G",
@@ -25891,7 +25741,7 @@
 "genres_eiga": [
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/97865/photo/e1340ea1ee2bd63f.jpg",
 "poster_small": "https://media.eiga.com/images/movie/97865/photo/e1340ea1ee2bd63f/320.jpg",
 "rating": "G",
@@ -25990,11 +25840,11 @@
 "98380": {
 "country": "ドイツ",
 "director": "ラモン・チュルヒャー",
-"fetched": "2026-12-26",
+"fetched": "2027-01-02",
 "genres_eiga": [
 "action"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/98380/photo/e765653e9608c98b.jpg",
 "poster_small": "https://media.eiga.com/images/movie/98380/photo/e765653e9608c98b/320.jpg",
 "rating": "G",
@@ -26040,7 +25890,7 @@
 "genres_eiga": [
 "anime"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/98684/photo/76a97bdcb6e05ba7.jpg",
 "poster_small": "https://media.eiga.com/images/movie/98684/photo/76a97bdcb6e05ba7/320.jpg",
 "rating": "G",
@@ -26168,7 +26018,7 @@
 "genres_eiga": [
 "romance"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/99293/photo/07a711efef46f978.jpg",
 "poster_small": "https://media.eiga.com/images/movie/99293/photo/07a711efef46f978/320.jpg",
 "rating": "G",
@@ -26349,7 +26199,7 @@
 "comedy",
 "drama"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/99668/photo/1ae806ed8388df24.jpg",
 "poster_small": "https://media.eiga.com/images/movie/99668/photo/1ae806ed8388df24/320.jpg",
 "rating": "G",
@@ -26371,7 +26221,7 @@
 "genres_eiga": [
 "anime"
 ],
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
 "poster": "https://media.eiga.com/images/movie/99764/photo/5491869f71c8ff3a.jpg",
 "poster_small": "https://media.eiga.com/images/movie/99764/photo/5491869f71c8ff3a/320.jpg",
 "rating": "G",
